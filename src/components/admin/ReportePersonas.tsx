@@ -1,7 +1,9 @@
 "use client";
 
 import { Fragment, useMemo, useState } from "react";
+import Link from "next/link";
 import {
+  BarChart3,
   Search,
   ChevronRight,
   ChevronDown,
@@ -141,7 +143,14 @@ export function ReportePersonas({ personas }: { personas: PersonaReporte[] }) {
                         )}
                       </td>
                       <td className="py-2.5 pr-4">
-                        <span className="block font-medium text-foreground">{p.name}</span>
+                        <Link
+                          href={`/reportes/usuario/${p.userId}`}
+                          onClick={(e) => e.stopPropagation()}
+                          className="group/l inline-flex items-center gap-1 font-medium text-foreground hover:text-primary"
+                        >
+                          {p.name}
+                          <BarChart3 className="h-3.5 w-3.5 text-muted-foreground group-hover/l:text-primary" />
+                        </Link>
                         <span className="block text-xs text-muted-foreground">{p.email}</span>
                       </td>
                       <td className="py-2.5 pr-4 text-muted-foreground">
@@ -173,6 +182,12 @@ export function ReportePersonas({ personas }: { personas: PersonaReporte[] }) {
                         <td />
                         <td colSpan={7} className="px-2 py-3">
                           <div className="rounded-lg border bg-card p-3">
+                            <Link
+                              href={`/reportes/usuario/${p.userId}`}
+                              className="float-right text-xs font-medium text-primary hover:underline"
+                            >
+                              Ver panel completo →
+                            </Link>
                             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                               Detalle por curso
                               <span className="ml-2 font-normal normal-case">

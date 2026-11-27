@@ -80,6 +80,7 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
           company: true,
           passingScore: true,
           grupos: { select: { id: true } },
+          assignments: { select: { userId: true } },
           modules: {
             select: {
               lessons: { select: { id: true } },
@@ -165,13 +166,15 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
   }
 
   // Elegibilidad por curso (misma regla que la visibilidad: INDUCCION a todos,
-  // resto por intersección de grupos).
+  // resto por intersección de grupos o asignación individual).
   const eligibleFor = (c: (typeof cursos)[number]): Set<string> => {
     if (c.category === "INDUCCION") return new Set(learnerIds);
     const groups = new Set(c.grupos.map((g) => g.id));
-    if (groups.size === 0) return new Set();
+    const asignados = new Set(c.assignments.map((a) => a.userId));
     return new Set(
-      learners.filter((u) => u.grupos.some((g) => groups.has(g.id))).map((u) => u.id),
+      learners
+        .filter((u) => asignados.has(u.id) || u.grupos.some((g) => groups.has(g.id)))
+        .map((u) => u.id),
     );
   };
 
@@ -435,6 +438,7 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
         dueDays: true,
         createdAt: true,
         grupos: { select: { id: true } },
+        assignments: { select: { userId: true } },
       },
     }),
     prisma.certificate.findMany({ select: { userId: true, courseId: true } }),
@@ -478,16 +482,17 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
   const cursoEsElegible = (
     c: (typeof cursos)[number],
     grupos: { id: string }[],
+    userId: string,
   ): boolean => {
     if (c.category === "INDUCCION") return true;
+    if (c.assignments.some((a) => a.userId === userId)) return true;
     const groups = new Set(c.grupos.map((g) => g.id));
-    if (groups.size === 0) return false;
     return grupos.some((g) => groups.has(g.id));
   };
 
   // Métricas por miembro
   const equipo: TeamMember[] = miembros.map((u) => {
-    const elegibles = cursos.filter((c) => cursoEsElegible(c, u.grupos));
+    const elegibles = cursos.filter((c) => cursoEsElegible(c, u.grupos, u.id));
     const certs = certsByUser.get(u.id) ?? new Set<string>();
     const completados = elegibles.filter((c) => certs.has(c.id)).length;
     const cursosVencidos: CursoVencido[] = elegibles
@@ -526,7 +531,7 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
   const cursosFin: CursoFinalizacion[] = cursos
     .map((c) => {
       const elegiblesMiembros = miembros.filter((u) =>
-        cursoEsElegible(c, u.grupos),
+        cursoEsElegible(c, u.grupos, u.id),
       );
       const completados = elegiblesMiembros.filter((u) =>
         (certsByUser.get(u.id) ?? new Set()).has(c.id),
@@ -618,6 +623,7 @@ export async function getReportePersonas(): Promise<PersonaReporte[]> {
           company: true,
           category: true,
           grupos: { select: { id: true } },
+          assignments: { select: { userId: true } },
           modules: {
             select: {
               lessons: { select: { id: true } },
@@ -706,10 +712,12 @@ export async function getReportePersonas(): Promise<PersonaReporte[]> {
   const esElegible = (
     c: (typeof cursos)[number],
     userGroups: { id: string }[],
+    userId: string,
   ): boolean => {
     if (c.category === "INDUCCION") return true;
+    if (c.assignments.some((a) => a.userId === userId)) return true;
     const g = new Set(c.grupos.map((x) => x.id));
-    return g.size > 0 && userGroups.some((x) => g.has(x.id));
+    return userGroups.some((x) => g.has(x.id));
   };
 
   return learners.map((u) => {
@@ -718,7 +726,7 @@ export async function getReportePersonas(): Promise<PersonaReporte[]> {
     const bestsGlobal: number[] = [];
 
     const cursosDetalle: PersonaCurso[] = cursos
-      .filter((c) => esElegible(c, u.grupos))
+      .filter((c) => esElegible(c, u.grupos, u.id))
       .map((c) => {
         const meta = courseMeta.get(c.id)!;
         const completedLessons = Math.min(
