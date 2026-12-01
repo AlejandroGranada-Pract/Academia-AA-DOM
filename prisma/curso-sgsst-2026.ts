@@ -48,7 +48,7 @@ async function resolverImagenes(modulos: Modulo[]) {
         const a = await prisma.imageAsset.create({
           data: {
             name: String(b.caption || b.file).slice(0, 200),
-            mime: String(b.mime),
+            mime: String(b.mime ?? (b.file.endsWith(".png") ? "image/png" : "image/jpeg")),
             size: data.length,
             data,
           },
