@@ -16,6 +16,7 @@ export type CursoMetric = {
   sinIniciar: number;
   tasaFinalizacion: number; // 0-100
   promedioExamen: number | null;
+  passingScore: number;
 };
 
 export type ExamenMetric = {
@@ -42,6 +43,13 @@ export type AlertaIntegridad = {
   fecha: string; // ISO
 };
 
+export type VideoAvance = {
+  userName: string;
+  leccion: string;
+  cursoTitle: string;
+  pct: number; // máximo % visto (0-100)
+};
+
 export type AdminMetrics = {
   usuariosActivos: number;
   cursosActivos: number;
@@ -52,6 +60,7 @@ export type AdminMetrics = {
   examenes: ExamenMetric[];
   ranking: RankingItem[];
   alertasIntegridad: AlertaIntegridad[];
+  avanceVideos: VideoAvance[];
 };
 
 export async function getAdminMetrics(): Promise<AdminMetrics> {
@@ -69,7 +78,9 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
           title: true,
           category: true,
           company: true,
+          passingScore: true,
           grupos: { select: { id: true } },
+          assignments: { select: { userId: true } },
           modules: {
             select: {
               lessons: { select: { id: true } },
@@ -155,13 +166,15 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
   }
 
   // Elegibilidad por curso (misma regla que la visibilidad: INDUCCION a todos,
-  // resto por intersección de grupos).
+  // resto por intersección de grupos o asignación individual).
   const eligibleFor = (c: (typeof cursos)[number]): Set<string> => {
     if (c.category === "INDUCCION") return new Set(learnerIds);
     const groups = new Set(c.grupos.map((g) => g.id));
-    if (groups.size === 0) return new Set();
+    const asignados = new Set(c.assignments.map((a) => a.userId));
     return new Set(
-      learners.filter((u) => u.grupos.some((g) => groups.has(g.id))).map((u) => u.id),
+      learners
+        .filter((u) => asignados.has(u.id) || u.grupos.some((g) => groups.has(g.id)))
+        .map((u) => u.id),
     );
   };
 
@@ -239,6 +252,7 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
         ? Math.round((completados / elegibles) * 100)
         : 0,
       promedioExamen,
+      passingScore: c.passingScore,
     };
   });
 
@@ -293,6 +307,29 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
     fecha: a.startedAt.toISOString(),
   }));
 
+  // Avance de videos: máximo % visto por persona en cada video de una lección.
+  const vistas = await prisma.videoView.findMany({
+    where: { user: { role: { in: [...LEARNER_ROLES] } } },
+    orderBy: { pct: "asc" }, // primero los que menos vieron
+    take: 300,
+    select: {
+      pct: true,
+      user: { select: { name: true } },
+      lesson: {
+        select: {
+          title: true,
+          module: { select: { course: { select: { title: true } } } },
+        },
+      },
+    },
+  });
+  const avanceVideos: VideoAvance[] = vistas.map((v) => ({
+    userName: v.user.name,
+    leccion: v.lesson.title,
+    cursoTitle: v.lesson.module?.course.title ?? "—",
+    pct: v.pct,
+  }));
+
   return {
     usuariosActivos: learners.length,
     cursosActivos: cursos.length,
@@ -305,6 +342,7 @@ export async function getAdminMetrics(): Promise<AdminMetrics> {
     examenes,
     ranking,
     alertasIntegridad,
+    avanceVideos,
   };
 }
 
@@ -400,6 +438,7 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
         dueDays: true,
         createdAt: true,
         grupos: { select: { id: true } },
+        assignments: { select: { userId: true } },
       },
     }),
     prisma.certificate.findMany({ select: { userId: true, courseId: true } }),
@@ -443,16 +482,17 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
   const cursoEsElegible = (
     c: (typeof cursos)[number],
     grupos: { id: string }[],
+    userId: string,
   ): boolean => {
     if (c.category === "INDUCCION") return true;
+    if (c.assignments.some((a) => a.userId === userId)) return true;
     const groups = new Set(c.grupos.map((g) => g.id));
-    if (groups.size === 0) return false;
     return grupos.some((g) => groups.has(g.id));
   };
 
   // Métricas por miembro
   const equipo: TeamMember[] = miembros.map((u) => {
-    const elegibles = cursos.filter((c) => cursoEsElegible(c, u.grupos));
+    const elegibles = cursos.filter((c) => cursoEsElegible(c, u.grupos, u.id));
     const certs = certsByUser.get(u.id) ?? new Set<string>();
     const completados = elegibles.filter((c) => certs.has(c.id)).length;
     const cursosVencidos: CursoVencido[] = elegibles
@@ -491,7 +531,7 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
   const cursosFin: CursoFinalizacion[] = cursos
     .map((c) => {
       const elegiblesMiembros = miembros.filter((u) =>
-        cursoEsElegible(c, u.grupos),
+        cursoEsElegible(c, u.grupos, u.id),
       );
       const completados = elegiblesMiembros.filter((u) =>
         (certsByUser.get(u.id) ?? new Set()).has(c.id),
@@ -525,4 +565,236 @@ export async function getLeaderMetrics(userId: string): Promise<LeaderMetrics> {
     cursosBajaFinalizacion: cursosFin,
     empleadosVencidos,
   };
+}
+
+// ===========================================================================
+// Reporte DETALLADO POR PERSONA (para admin): cada empleado con su avance por
+// curso, promedio de exámenes, certificados y última actividad.
+// ===========================================================================
+
+export type PersonaCurso = {
+  courseId: string;
+  title: string;
+  company: string;
+  pct: number; // % del curso (lecciones completadas + exámenes aprobados)
+  completado: boolean; // tiene certificado
+  examenPromedio: number | null; // promedio de sus mejores puntajes en el curso
+};
+
+export type PersonaReporte = {
+  userId: string;
+  name: string;
+  email: string;
+  area: string | null;
+  company: string;
+  grupos: string[];
+  cursosElegibles: number;
+  completados: number;
+  enProgreso: number;
+  sinIniciar: number;
+  avancePromedio: number; // promedio de % sobre los cursos elegibles
+  examenPromedio: number | null; // promedio global de sus exámenes
+  certificados: number;
+  ultimaActividad: string | null; // ISO
+  cursos: PersonaCurso[];
+};
+
+export async function getReportePersonas(): Promise<PersonaReporte[]> {
+  const [learners, cursos, certificados, progresos, intentos] =
+    await Promise.all([
+      prisma.user.findMany({
+        where: { active: true, role: { in: [...LEARNER_ROLES] } },
+        orderBy: { name: "asc" },
+        select: {
+          id: true,
+          name: true,
+          email: true,
+          area: true,
+          company: true,
+          grupos: { select: { id: true, name: true } },
+        },
+      }),
+      prisma.course.findMany({
+        where: { status: "PUBLISHED" },
+        orderBy: { title: "asc" },
+        select: {
+          id: true,
+          title: true,
+          company: true,
+          category: true,
+          grupos: { select: { id: true } },
+          assignments: { select: { userId: true } },
+          modules: {
+            select: {
+              lessons: { select: { id: true } },
+              exams: { select: { id: true } },
+            },
+          },
+        },
+      }),
+      prisma.certificate.findMany({ select: { userId: true, courseId: true } }),
+      prisma.userProgress.findMany({
+        where: { status: "COMPLETED" },
+        select: { userId: true, lessonId: true, completedAt: true },
+      }),
+      prisma.examAttempt.findMany({
+        where: { status: "COMPLETED" },
+        select: {
+          userId: true,
+          examId: true,
+          score: true,
+          passed: true,
+          completedAt: true,
+        },
+      }),
+    ]);
+
+  const learnerIds = new Set(learners.map((u) => u.id));
+
+  // Metadatos por curso: lecciones/exámenes y mapas inversos.
+  const lessonToCourse = new Map<string, string>();
+  const examToCourse = new Map<string, string>();
+  const courseMeta = new Map<
+    string,
+    { totalLessons: number; examIds: string[] }
+  >();
+  for (const c of cursos) {
+    const lessons = c.modules.flatMap((m) => m.lessons.map((l) => l.id));
+    const examIds = c.modules.flatMap((m) => m.exams.map((e) => e.id));
+    for (const l of lessons) lessonToCourse.set(l, c.id);
+    for (const e of examIds) examToCourse.set(e, c.id);
+    courseMeta.set(c.id, { totalLessons: lessons.length, examIds });
+  }
+
+  // Lecciones completadas por (usuario, curso).
+  const doneLessons = new Map<string, Map<string, number>>(); // userId → courseId → count
+  // Última actividad por usuario.
+  const lastActivity = new Map<string, number>();
+  const touch = (userId: string, at: Date | null) => {
+    if (!at) return;
+    const t = at.getTime();
+    if (t > (lastActivity.get(userId) ?? 0)) lastActivity.set(userId, t);
+  };
+  for (const p of progresos) {
+    if (!learnerIds.has(p.userId)) continue;
+    const courseId = lessonToCourse.get(p.lessonId);
+    if (!courseId) continue;
+    const perCourse =
+      doneLessons.get(p.userId) ??
+      doneLessons.set(p.userId, new Map()).get(p.userId)!;
+    perCourse.set(courseId, (perCourse.get(courseId) ?? 0) + 1);
+    touch(p.userId, p.completedAt);
+  }
+
+  // Mejor puntaje / aprobado por (usuario, examen).
+  const bestByUserExam = new Map<string, { best: number; passed: boolean }>();
+  const key = (u: string, e: string) => `${u}:${e}`;
+  for (const a of intentos) {
+    if (!learnerIds.has(a.userId)) continue;
+    const k = key(a.userId, a.examId);
+    const prev = bestByUserExam.get(k) ?? { best: 0, passed: false };
+    prev.best = Math.max(prev.best, a.score);
+    prev.passed = prev.passed || a.passed;
+    bestByUserExam.set(k, prev);
+    touch(a.userId, a.completedAt);
+  }
+
+  // Certificados por usuario.
+  const certsByUser = new Map<string, Set<string>>();
+  for (const cert of certificados) {
+    if (!learnerIds.has(cert.userId)) continue;
+    (certsByUser.get(cert.userId) ??
+      certsByUser.set(cert.userId, new Set()).get(cert.userId)!).add(
+      cert.courseId,
+    );
+  }
+
+  const esElegible = (
+    c: (typeof cursos)[number],
+    userGroups: { id: string }[],
+    userId: string,
+  ): boolean => {
+    if (c.category === "INDUCCION") return true;
+    if (c.assignments.some((a) => a.userId === userId)) return true;
+    const g = new Set(c.grupos.map((x) => x.id));
+    return userGroups.some((x) => g.has(x.id));
+  };
+
+  return learners.map((u) => {
+    const certSet = certsByUser.get(u.id) ?? new Set<string>();
+    const doneByCourse = doneLessons.get(u.id) ?? new Map<string, number>();
+    const bestsGlobal: number[] = [];
+
+    const cursosDetalle: PersonaCurso[] = cursos
+      .filter((c) => esElegible(c, u.grupos, u.id))
+      .map((c) => {
+        const meta = courseMeta.get(c.id)!;
+        const completedLessons = Math.min(
+          doneByCourse.get(c.id) ?? 0,
+          meta.totalLessons,
+        );
+        const bestsCurso: number[] = [];
+        let passedExams = 0;
+        for (const eid of meta.examIds) {
+          const b = bestByUserExam.get(key(u.id, eid));
+          if (b) {
+            bestsCurso.push(b.best);
+            bestsGlobal.push(b.best);
+            if (b.passed) passedExams += 1;
+          }
+        }
+        const total = meta.totalLessons + meta.examIds.length;
+        const done = completedLessons + passedExams;
+        const completado = certSet.has(c.id);
+        const pct = completado
+          ? 100
+          : total > 0
+            ? Math.round((done / total) * 100)
+            : 0;
+        const examenPromedio = bestsCurso.length
+          ? Math.round(bestsCurso.reduce((s, x) => s + x, 0) / bestsCurso.length)
+          : null;
+        return {
+          courseId: c.id,
+          title: c.title,
+          company: c.company,
+          pct,
+          completado,
+          examenPromedio,
+        };
+      });
+
+    const completados = cursosDetalle.filter((c) => c.completado).length;
+    const enProgreso = cursosDetalle.filter(
+      (c) => !c.completado && c.pct > 0,
+    ).length;
+    const sinIniciar = cursosDetalle.length - completados - enProgreso;
+    const avancePromedio = cursosDetalle.length
+      ? Math.round(
+          cursosDetalle.reduce((s, c) => s + c.pct, 0) / cursosDetalle.length,
+        )
+      : 0;
+    const examenPromedio = bestsGlobal.length
+      ? Math.round(bestsGlobal.reduce((s, x) => s + x, 0) / bestsGlobal.length)
+      : null;
+    const la = lastActivity.get(u.id);
+
+    return {
+      userId: u.id,
+      name: u.name,
+      email: u.email,
+      area: u.area,
+      company: u.company,
+      grupos: u.grupos.map((g) => g.name),
+      cursosElegibles: cursosDetalle.length,
+      completados,
+      enProgreso,
+      sinIniciar,
+      avancePromedio,
+      examenPromedio,
+      certificados: certSet.size,
+      ultimaActividad: la ? new Date(la).toISOString() : null,
+      cursos: cursosDetalle,
+    };
+  });
 }

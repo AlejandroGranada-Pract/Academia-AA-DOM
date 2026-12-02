@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import {
   Users2,
@@ -80,7 +81,13 @@ export default async function MiEquipoPage() {
                   {m.equipo.map((p) => (
                     <tr key={p.userId} className="border-b last:border-0">
                       <td className="py-2.5 pr-4 font-medium text-foreground">
-                        {p.name}
+                        <Link
+                          href={`/reportes/usuario/${p.userId}`}
+                          className="inline-flex items-center gap-1 hover:text-primary"
+                        >
+                          {p.name}
+                          <ChevronRight className="h-3.5 w-3.5 text-muted-foreground" />
+                        </Link>
                       </td>
                       <td className="py-2.5 pr-4 text-muted-foreground">
                         {p.completados}

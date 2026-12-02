@@ -1,0 +1,3656 @@
+[
+ {
+  "title": "Bienvenida y fundamentos del SG-SST",
+  "lecciones": [
+   {
+    "title": "Bienvenida: tu seguridad es prioridad",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Esta inducción te da el conocimiento esencial del Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST): qué es, quiénes participan, qué exige la ley y, sobre todo, qué te corresponde a ti para trabajar de forma segura y saludable."
+     },
+     {
+      "type": "heading",
+      "text": "Cómo funciona este curso"
+     },
+     {
+      "type": "list",
+      "items": [
+       "15 módulos, de los fundamentos a las emergencias.",
+       "Cada módulo termina con una evaluación corta; apruebas con 80 %.",
+       "Al final hay una evaluación integradora.",
+       "Al aprobar todo recibes tu certificado de inducción SG-SST, verificable con código QR.",
+       "Si tienes dudas, usa el foro de cada lección: SST responde ahí."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Todo trabajador es sujeto activo del SG-SST (Decreto 1072 de 2015, Art. 2.2.4.6.8). No eres espectador del sistema: lo construyes con lo que haces cada día."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Este curso aplica para Ambiente Azul y DOM Design, en todas las sedes, y se repite cada año como reinducción."
+     }
+    ]
+   },
+   {
+    "title": "¿Qué es el SG-SST? El ciclo PHVA",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "El SG-SST es un proceso lógico y por etapas, basado en la mejora continua, que incluye la política, la organización, la planificación, la aplicación, la evaluación, la auditoría y las acciones de mejora. Su objetivo es anticipar, reconocer, evaluar y controlar los riesgos que puedan afectar la seguridad y la salud en el trabajo."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Marco principal: Ley 1562 de 2012 · Decreto 1072 de 2015 · Resolución 0312 de 2019."
+     },
+     {
+      "type": "heading",
+      "text": "El ciclo PHVA"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Etapa",
+       "Qué significa en la práctica"
+      ],
+      "rows": [
+       [
+        "Planificar",
+        "Identificar peligros, evaluar riesgos, fijar objetivos y definir el plan de trabajo anual."
+       ],
+       [
+        "Hacer",
+        "Implementar los controles: capacitaciones, EPP, mantenimiento, programas de prevención."
+       ],
+       [
+        "Verificar",
+        "Inspecciones, indicadores, investigación de accidentes y auditorías para saber si lo planeado funciona."
+       ],
+       [
+        "Actuar",
+        "Tomar acciones correctivas y de mejora con lo aprendido, y volver a empezar el ciclo."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Tú participas en las cuatro etapas: cuando reportas un peligro (Planificar), usas tus EPP (Hacer), respondes una inspección (Verificar) o propones una mejora (Actuar)."
+     }
+    ]
+   },
+   {
+    "title": "Nuestras políticas",
+    "durationMin": 8,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "En la empresa trabajamos para garantizar ambientes laborales seguros, saludables y respetuosos, orientados al bienestar integral de todos los colaboradores. Estas son las cuatro políticas que guían el sistema."
+     },
+     {
+      "type": "image",
+      "file": "img1.jpg",
+      "mime": "image/jpeg",
+      "caption": "Política del SG-SST y Política de prevención de alcohol, tabaco y sustancias psicoactivas"
+     },
+     {
+      "type": "heading",
+      "text": "1. Política del SG-SST"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Identificamos peligros y controlamos riesgos.",
+       "Prevenimos accidentes de trabajo y enfermedades laborales.",
+       "Proporcionamos condiciones de trabajo seguras y saludables.",
+       "Cumplimos la normatividad legal vigente en SST.",
+       "Promovemos la participación y consulta de los trabajadores.",
+       "Capacitamos permanentemente al personal.",
+       "Mejoramos continuamente nuestro SG-SST."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "2. Prevención de alcohol, tabaco y sustancias psicoactivas"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Está prohibido consumir alcohol, tabaco o sustancias psicoactivas durante la jornada laboral.",
+       "No se permite ingresar o trabajar bajo sus efectos.",
+       "Está prohibida la posesión, distribución o comercialización de sustancias ilícitas.",
+       "Promovemos hábitos de vida saludable, campañas de sensibilización y el bienestar físico, mental y social."
+      ]
+     },
+     {
+      "type": "image",
+      "file": "img2.jpg",
+      "mime": "image/jpeg",
+      "caption": "Política de prevención del acoso laboral y sexual, y Política de desconexión laboral"
+     },
+     {
+      "type": "heading",
+      "text": "3. Prevención del acoso laboral y acoso sexual laboral"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Promovemos el respeto, la dignidad y la igualdad.",
+       "Fomentamos relaciones laborales sanas y respetuosas.",
+       "Disponemos de mecanismos confidenciales para reportar situaciones de acoso.",
+       "Protegemos a las personas involucradas frente a represalias.",
+       "Impulsamos la comunicación asertiva y la sana convivencia."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "4. Desconexión laboral"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Tienes derecho a desconectarte fuera de la jornada laboral.",
+       "Se respetan vacaciones, licencias, permisos e incapacidades.",
+       "No existe obligación de responder llamadas, mensajes o correos fuera del horario laboral.",
+       "Promovemos el equilibrio entre la vida laboral, personal y familiar, y el uso responsable de las tecnologías de comunicación."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Tu compromiso: reporta actos y condiciones inseguras, usa tus EPP y participa activamente en las actividades de SST."
+     }
+    ]
+   },
+   {
+    "title": "¿Quiénes hacen parte del SG-SST?",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La prevención funciona como una red: cada actor tiene un papel y el sistema solo funciona si todos cumplen el suyo."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Actor",
+       "Su papel"
+      ],
+      "rows": [
+       [
+        "Empleador / Dirección",
+        "Lidera, asigna recursos y responde por el sistema."
+       ],
+       [
+        "Responsable SST",
+        "Planifica, ejecuta, acompaña, mide y mejora."
+       ],
+       [
+        "Jefes y líderes de área",
+        "Hacen cumplir los procedimientos en su equipo y gestionan los reportes."
+       ],
+       [
+        "Trabajadores",
+        "Participan, reportan y aplican los controles."
+       ],
+       [
+        "COPASST",
+        "Promueve la participación y apoya la gestión preventiva."
+       ],
+       [
+        "Comité de Convivencia",
+        "Previene y gestiona situaciones de acoso laboral."
+       ],
+       [
+        "ARL",
+        "Asesora y acompaña en prevención según sus competencias."
+       ],
+       [
+        "Brigada de emergencias",
+        "Apoya la preparación y respuesta ante emergencias."
+       ],
+       [
+        "Contratistas / visitantes",
+        "Cumplen las reglas y procedimientos aplicables."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Responsable del SG-SST: [POR COMPLETAR: Nombre y contacto del responsable SST] · ARL: [POR COMPLETAR: Nombre de la ARL y línea de atención]"
+     }
+    ]
+   },
+   {
+    "title": "Objetivos del SG-SST",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Todo lo que hacemos en seguridad y salud en el trabajo apunta a seis propósitos:"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Objetivo",
+       "En qué consiste"
+      ],
+      "rows": [
+       [
+        "Proteger la vida y la salud",
+        "Prevenir lesiones, enfermedades laborales y muertes derivadas del trabajo."
+       ],
+       [
+        "Identificar y controlar peligros",
+        "Anticipar, reconocer, evaluar y valorar los riesgos de cada labor."
+       ],
+       [
+        "Cumplir la normatividad",
+        "Garantizar el cumplimiento de la legislación nacional en riesgos laborales."
+       ],
+       [
+        "Promover el bienestar integral",
+        "Fomentar la salud física, mental y social de todos los trabajadores."
+       ],
+       [
+        "Mejorar continuamente",
+        "Evaluar el desempeño del sistema y ajustar acciones de forma permanente."
+       ],
+       [
+        "Fomentar la participación",
+        "Involucrar activamente a trabajadores y empleador en la gestión del riesgo."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Objetivos e indicadores del año: [POR COMPLETAR: metas SG-SST 2026 de la empresa, si SST quiere publicarlas]"
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Fundamentos del SG-SST",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "¿Cuál es el orden correcto del ciclo de mejora continua del SG-SST?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Hacer, Planificar, Actuar, Verificar",
+      "Planificar, Hacer, Verificar, Actuar",
+      "Verificar, Actuar, Planificar, Hacer",
+      "Planificar, Verificar, Hacer, Actuar"
+     ],
+     "correctAnswer": 1,
+     "explanation": "PHVA: Planificar, Hacer, Verificar y Actuar."
+    },
+    {
+     "question": "Según el Decreto 1072 de 2015, el trabajador es un sujeto pasivo del SG-SST: solo recibe capacitaciones.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Todo trabajador es sujeto activo del SG-SST."
+    },
+    {
+     "question": "¿Quién asesora y acompaña a la empresa en prevención según sus competencias?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "La EPS",
+      "La ARL",
+      "La caja de compensación",
+      "El fondo de pensiones"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La ARL asesora y acompaña en prevención de riesgos laborales."
+    },
+    {
+     "question": "Según la política de desconexión laboral, ¿qué es correcto? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "No hay obligación de responder mensajes fuera del horario laboral",
+      "Se respetan vacaciones, licencias e incapacidades",
+      "Debes estar disponible por WhatsApp los fines de semana",
+      "Se promueve el equilibrio entre vida laboral, personal y familiar"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "La desconexión laboral protege tu tiempo fuera de la jornada."
+    },
+    {
+     "question": "¿Cuál de estos NO es un objetivo del SG-SST?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Proteger la vida y la salud",
+      "Mejorar continuamente",
+      "Aumentar la jornada laboral",
+      "Fomentar la participación"
+     ],
+     "correctAnswer": 2,
+     "explanation": "Aumentar la jornada no es un objetivo del sistema."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Marco normativo 2024–2026",
+  "lecciones": [
+   {
+    "title": "Pilares normativos del SG-SST",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La columna vertebral del SG-SST en Colombia:"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Norma",
+       "Qué establece"
+      ],
+      "rows": [
+       [
+        "Ley 1562 de 2012",
+        "Modifica el Sistema General de Riesgos Laborales; define accidente de trabajo y enfermedad laboral."
+       ],
+       [
+        "Decreto 1072 de 2015",
+        "Decreto Único Reglamentario del Sector Trabajo (incluye el capítulo del SG-SST)."
+       ],
+       [
+        "Resolución 0312 de 2019",
+        "Estándares mínimos del SG-SST según tamaño y nivel de riesgo de la empresa."
+       ],
+       [
+        "Resolución 2400 de 1979",
+        "Disposiciones de vivienda, higiene y seguridad industrial."
+       ]
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Otras normas que verás en este curso"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Norma",
+       "Tema"
+      ],
+      "rows": [
+       [
+        "Ley 1010 de 2006",
+        "Acoso laboral."
+       ],
+       [
+        "Resolución 1401 de 2007",
+        "Investigación de incidentes y accidentes de trabajo."
+       ],
+       [
+        "Decreto 1477 de 2014",
+        "Tabla de enfermedades laborales."
+       ],
+       [
+        "Resolución 2764 de 2022",
+        "Batería de instrumentos de riesgo psicosocial."
+       ],
+       [
+        "Resolución 4272 de 2021",
+        "Trabajo seguro en alturas."
+       ],
+       [
+        "Resolución 0491 de 2020",
+        "Trabajo en espacios confinados."
+       ],
+       [
+        "Ley 2050 de 2020 y Resolución 40595 de 2022",
+        "Plan Estratégico de Seguridad Vial (PESV)."
+       ],
+       [
+        "Ley 2191 de 2022",
+        "Desconexión laboral."
+       ],
+       [
+        "Decreto 1496 de 2018",
+        "Sistema Globalmente Armonizado (SGA) para productos químicos."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "No necesitas memorizar números de normas. Lo importante es saber que tu seguridad tiene respaldo legal y que hay obligaciones tanto para la empresa como para ti."
+     }
+    ]
+   },
+   {
+    "title": "Novedades 2025: salud y bienestar",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Norma",
+       "Qué cambia"
+      ],
+      "rows": [
+       [
+        "Resolución 1890 de 2025",
+        "Lineamientos generales para fortalecer la implementación del SG-SST y la cultura de prevención."
+       ],
+       [
+        "Resolución 1843 de 2025",
+        "Actualiza la reglamentación de las evaluaciones médicas ocupacionales (ingreso, periódicas y egreso)."
+       ],
+       [
+        "Decreto 0729 de 2025",
+        "Adopta la Política Nacional de Salud Mental 2025–2034, con metas anuales de seguimiento."
+       ],
+       [
+        "Circular 009 de 2025",
+        "Exige la autoevaluación de estándares mínimos y un plan de mejora verificable."
+       ],
+       [
+        "Resolución 908 de 2025",
+        "Lineamientos para la renovación y digitalización de licencias en SST."
+       ],
+       [
+        "Ley 2460 de 2025",
+        "Disposiciones para fortalecer la atención prioritaria en salud mental."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Qué significa para ti: tus exámenes médicos ocupacionales, la atención a tu salud mental y la evaluación del sistema tienen hoy reglas más exigentes."
+     }
+    ]
+   },
+   {
+    "title": "Novedades 2025: convivencia y protección",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Norma",
+       "Qué cambia"
+      ],
+      "rows": [
+       [
+        "Decreto 0405 de 2025",
+        "Prohíbe el despido de víctimas de acoso sexual durante el trámite y hasta seis meses después de la denuncia."
+       ],
+       [
+        "Resolución 3461 de 2025",
+        "Regula el Comité de Convivencia Laboral: votación secreta, suplentes y plazos."
+       ],
+       [
+        "Resolución 4179 de 2025",
+        "Nuevo modelo de inspección laboral: amplía lo que se evalúa y lo que debe evidenciarse."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Denunciar acoso está protegido. Si lo vives o lo presencias, puedes usar los canales sin miedo a represalias."
+     }
+    ]
+   },
+   {
+    "title": "Panorama 2026",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "El SG-SST entra en 2026 con mayor exigencia en inspección, trazabilidad y enfoque diferencial en salud mental."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Tema",
+       "Qué se exige"
+      ],
+      "rows": [
+       [
+        "Autoevaluación",
+        "Reporte anual de estándares mínimos SG-SST para toda empresa con al menos un trabajador."
+       ],
+       [
+        "Salud mental",
+        "Intervención y seguimiento real de la batería de riesgo psicosocial, no solo su aplicación documental."
+       ],
+       [
+        "Jornada nocturna",
+        "Incorporar fatiga laboral, riesgo público y ajustes al Plan Estratégico de Seguridad Vial."
+       ],
+       [
+        "Inspección técnica",
+        "El modelo de la Res. 4179 de 2025 exige ejecución real y trazabilidad, no solo documentos."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Lo que cuenta es lo que se hace y se puede demostrar. Por eso tus reportes, asistencias y evaluaciones en esta Academia también son evidencia del sistema."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Marco normativo",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "¿Qué resolución define los estándares mínimos del SG-SST?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Resolución 2400 de 1979",
+      "Resolución 0312 de 2019",
+      "Resolución 1956 de 2008",
+      "Ley 1562 de 2012"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La Resolución 0312 de 2019 fija los estándares mínimos."
+    },
+    {
+     "question": "¿Cuál es el Decreto Único Reglamentario del Sector Trabajo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Decreto 1072 de 2015",
+      "Decreto 0729 de 2025",
+      "Decreto 0405 de 2025",
+      "Decreto 1477 de 2014"
+     ],
+     "correctAnswer": 0,
+     "explanation": "El Decreto 1072 de 2015 reúne la reglamentación del sector trabajo."
+    },
+    {
+     "question": "El Decreto 0405 de 2025 protege a las víctimas de acoso sexual contra el despido durante el trámite y hasta seis meses después de la denuncia.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Así lo establece la norma."
+    },
+    {
+     "question": "Para 2026, frente al riesgo psicosocial, basta con aplicar la batería y archivar los resultados.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Se exige intervención y seguimiento real."
+    },
+    {
+     "question": "¿Qué norma regula el trabajo seguro en alturas?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Resolución 0491 de 2020",
+      "Resolución 4272 de 2021",
+      "Ley 1010 de 2006",
+      "Resolución 2764 de 2022"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La Resolución 4272 de 2021 regula el trabajo en alturas."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Derechos, obligaciones y participación",
+  "lecciones": [
+   {
+    "title": "Obligaciones del empleador",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Decreto 1072 de 2015, Art. 2.2.4.6.8 · Resolución 0312 de 2019"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Obligación",
+       "Qué implica"
+      ],
+      "rows": [
+       [
+        "Definir y divulgar la política de SST",
+        "Firmada, fechada y comunicada a todos los niveles de la organización."
+       ],
+       [
+        "Asignar recursos",
+        "Financieros, técnicos y de personal necesarios para el SG-SST."
+       ],
+       [
+        "Rendir cuentas",
+        "Sobre el desempeño del sistema ante los niveles pertinentes."
+       ],
+       [
+        "Cumplir la normatividad",
+        "Aplicar los requisitos legales en riesgos laborales."
+       ],
+       [
+        "Gestionar peligros y riesgos",
+        "Identificar, evaluar y controlar los riesgos de cada actividad."
+       ],
+       [
+        "Garantizar capacitación",
+        "Formación gratuita en SST a todos los trabajadores, sin importar su vinculación."
+       ],
+       [
+        "Afiliar a riesgos laborales",
+        "Desde el primer día, con el nivel de riesgo correspondiente."
+       ],
+       [
+        "Supervisar el sistema",
+        "Verificar el cumplimiento de las medidas de prevención y control."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tus responsabilidades como colaborador",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Todo trabajador es corresponsable de su seguridad y la de sus compañeros (Decreto 1072 de 2015, Art. 2.2.4.6.10):"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Cuidar tu salud integral: autocuidado físico y mental dentro y fuera del trabajo.",
+       "Suministrar información veraz sobre tu estado de salud al ingreso y durante el contrato.",
+       "Cumplir las normas, reglamentos, procedimientos e instrucciones del SG-SST.",
+       "Reportar oportunamente peligros y condiciones inseguras a tu jefe o al COPASST.",
+       "Participar en las capacitaciones programadas.",
+       "Usar y mantener en buen estado los elementos de protección personal asignados.",
+       "Contribuir al cumplimiento de los objetivos y metas del SG-SST.",
+       "Estar atento a tu entorno y actuar de forma preventiva ante cualquier riesgo."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Incumplir de forma reiterada las normas de SST puede tener consecuencias disciplinarias, según el Reglamento Interno de Trabajo."
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Reportar no es delatar. Un reporte a tiempo evita que una condición insegura se convierta en un accidente."
+     }
+    ]
+   },
+   {
+    "title": "Tus derechos en riesgos laborales",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Al estar afiliado a la ARL tienes derechos concretos si sufres un accidente de trabajo o una enfermedad laboral:"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Derecho",
+       "En qué consiste"
+      ],
+      "rows": [
+       [
+        "Afiliación desde el primer día",
+        "La empresa paga el 100 % de la cotización a la ARL; a ti no se te descuenta."
+       ],
+       [
+        "Prestaciones asistenciales",
+        "Atención médica, quirúrgica, hospitalaria, medicamentos, rehabilitación, prótesis y transporte relacionados con el evento."
+       ],
+       [
+        "Prestaciones económicas",
+        "Subsidio por incapacidad temporal, indemnización por incapacidad permanente parcial, pensión de invalidez o de sobrevivientes, según el caso."
+       ],
+       [
+        "Reintegro y reubicación",
+        "Volver a tu cargo o a uno compatible con tu condición de salud, con las recomendaciones médicas."
+       ],
+       [
+        "Información y capacitación",
+        "Conocer los peligros de tu labor y recibir formación gratuita en SST."
+       ],
+       [
+        "Participación",
+        "Elegir y ser elegido en el COPASST y el Comité de Convivencia."
+       ],
+       [
+        "No represalias",
+        "Reportar peligros, accidentes o acoso no puede generarte sanciones."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Tu ARL: [POR COMPLETAR: nombre] · Línea de atención 24 h: [POR COMPLETAR: número] · App o portal: [POR COMPLETAR: enlace]"
+     }
+    ]
+   },
+   {
+    "title": "COPASST y Comité de Convivencia",
+    "durationMin": 7,
+    "blocks": [
+     {
+      "type": "heading",
+      "text": "COPASST"
+     },
+     {
+      "type": "paragraph",
+      "text": "Comité Paritario de Seguridad y Salud en el Trabajo. En empresas con menos de 10 trabajadores esta función la cumple el Vigía de SST."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Vigila el desarrollo del SG-SST dentro de la empresa.",
+       "Recibe y da trámite a las quejas sobre condiciones inseguras.",
+       "Participa en inspecciones, investigaciones de accidentes y actividades de promoción y prevención.",
+       "Se conforma de manera paritaria: representantes del empleador y de los trabajadores, elegidos para un periodo de dos años."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "[POR COMPLETAR: imagen] Afiche “Conoce a los integrantes del COPASST” (de la presentación, con fotos y cargos). Se sube como imagen a la Academia."
+     },
+     {
+      "type": "heading",
+      "text": "Comité de Convivencia Laboral"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Previene el acoso laboral mediante mecanismos de diálogo confidencial.",
+       "Se conforma por votación secreta, con miembros principales y suplentes (Resolución 3461 de 2025).",
+       "Tiene plazos definidos para recibir y tramitar quejas.",
+       "La Ley 2365 de 2024 refuerza la prevención del acoso sexual laboral."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "[POR COMPLETAR: imagen] Afiche del Comité de Convivencia Laboral (de la presentación). Se sube como imagen a la Academia."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Contacto COPASST: [POR COMPLETAR: correo o canal] · Contacto Comité de Convivencia: [POR COMPLETAR: correo o canal confidencial]"
+     }
+    ]
+   },
+   {
+    "title": "Contratistas, visitantes y trabajo con terceros",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "En instalaciones de piscinas y spas, obras y showrooms compartimos espacio con contratistas, clientes y visitantes. Todos deben cumplir las reglas de SST."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Los contratistas deben estar afiliados a seguridad social y ARL antes de iniciar.",
+       "Reciben inducción sobre los peligros del lugar y el plan de emergencias.",
+       "Usan los EPP que exige la tarea, igual que el personal propio.",
+       "Los visitantes van acompañados en áreas de riesgo (bodega, cuartos de máquinas, obra).",
+       "En obra de un cliente se cumplen también las reglas SST del constructor o administrador."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Si ves a un contratista o visitante en una situación de riesgo, adviértele con respeto y avisa a tu jefe."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Derechos, obligaciones y participación",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "¿Desde cuándo debe el empleador afiliarte al Sistema de Riesgos Laborales?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Después del periodo de prueba",
+      "Desde el primer día",
+      "Al mes de ingreso",
+      "Solo si el cargo es de riesgo alto"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La afiliación es desde el primer día, con el nivel de riesgo correspondiente."
+    },
+    {
+     "question": "La cotización a la ARL se descuenta del salario del trabajador.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La paga el empleador en su totalidad."
+    },
+    {
+     "question": "¿Cuáles son responsabilidades del colaborador? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Reportar condiciones inseguras",
+      "Usar correctamente sus EPP",
+      "Asignar el presupuesto del SG-SST",
+      "Dar información veraz sobre su salud"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Asignar recursos es obligación del empleador."
+    },
+    {
+     "question": "¿Qué comité recibe y tramita las quejas sobre condiciones inseguras?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Comité de Convivencia",
+      "COPASST",
+      "Brigada de emergencias",
+      "Comité de compras"
+     ],
+     "correctAnswer": 1,
+     "explanation": "El COPASST vigila el SG-SST y tramita quejas de condiciones inseguras."
+    },
+    {
+     "question": "Un contratista llega a instalar equipos en una sede. ¿Qué debe tener antes de iniciar?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Nada, solo su herramienta",
+      "Afiliación a seguridad social y ARL, inducción y EPP",
+      "Solo el uniforme de la empresa",
+      "Una carta del cliente"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Los terceros cumplen las mismas reglas de SST."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Identificación de peligros y control de riesgos",
+  "lecciones": [
+   {
+    "title": "Peligro, riesgo y sus categorías",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Un peligro es cualquier fuente o situación con potencial de causar daño: una escalera en mal estado, un químico, una postura. El riesgo es la combinación de la probabilidad de que ese daño ocurra y su gravedad."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "La Resolución 2607 de 2024 actualiza las disposiciones para identificar peligros y evaluar riesgos en todos los sectores económicos."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Categoría",
+       "Ejemplos"
+      ],
+      "rows": [
+       [
+        "Físico",
+        "Ruido, vibración, temperaturas extremas, iluminación, radiación solar."
+       ],
+       [
+        "Químico",
+        "Gases, vapores, polvos, líquidos y sustancias peligrosas."
+       ],
+       [
+        "Biológico",
+        "Virus, bacterias, hongos, fluidos corporales, picaduras."
+       ],
+       [
+        "Psicosocial",
+        "Carga mental, relaciones, jornada de trabajo, atención al cliente."
+       ],
+       [
+        "Biomecánico",
+        "Posturas, movimientos repetitivos, manipulación de cargas."
+       ],
+       [
+        "Condiciones de seguridad",
+        "Locativo, eléctrico, mecánico, alturas, espacios confinados, tránsito, público."
+       ],
+       [
+        "Fenómenos naturales",
+        "Sismo, inundación, vendaval, tormenta eléctrica."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "La matriz de peligros",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La empresa registra en la matriz de identificación de peligros, evaluación y valoración de riesgos cada actividad, sus peligros y los controles. En Colombia la metodología de referencia es la Guía Técnica Colombiana GTC 45."
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Se listan los procesos y actividades, rutinarias y no rutinarias.",
+       "2. Se identifican los peligros de cada actividad.",
+       "3. Se revisan los controles que ya existen.",
+       "4. Se valora el riesgo (nivel I a IV) según probabilidad y consecuencia.",
+       "5. Se decide si es aceptable y se definen nuevos controles.",
+       "6. Se actualiza cuando cambian los procesos, ocurre un accidente o hay un nuevo peligro."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Consulta la matriz de tu área con [POR COMPLETAR: responsable SST]. Peligros prioritarios de nuestras empresas: [POR COMPLETAR: lista por área: bodega, instalación y servicio técnico, showroom, oficina, conducción]"
+     }
+    ]
+   },
+   {
+    "title": "Jerarquía de controles",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "No todos los controles protegen igual. El Decreto 1072 de 2015 (Art. 2.2.4.6.24) ordena aplicarlos en este orden, del más efectivo al menos efectivo:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Eliminación: quitar el peligro. Ejemplo: ensamblar en el piso en lugar de en altura.",
+       "2. Sustitución: cambiar por algo menos peligroso. Ejemplo: un químico menos tóxico.",
+       "3. Controles de ingeniería: aislar el peligro. Ejemplo: guardas en máquinas, ventilación, barandas.",
+       "4. Controles administrativos: procedimientos, señalización, permisos de trabajo, rotación, capacitación.",
+       "5. Elementos de protección personal: la última barrera entre el peligro y tu cuerpo."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Si la única protección de una tarea es el EPP, pregúntate si se puede eliminar, sustituir o aislar el peligro primero."
+     }
+    ]
+   },
+   {
+    "title": "Actos y condiciones inseguras: cómo reportarlos",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "",
+       "Qué es",
+       "Ejemplos"
+      ],
+      "rows": [
+       [
+        "Acto inseguro",
+        "Una acción u omisión de una persona que la expone al riesgo.",
+        "No usar EPP, usar el celular mientras conduces, retirar una guarda, correr con herramientas."
+       ],
+       [
+        "Condición insegura",
+        "Una situación del entorno que puede causar un accidente.",
+        "Piso mojado sin señal, cable pelado, escalera dañada, extintor vencido, estantería inestable."
+       ]
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "¿Cómo reporto?"
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Si el peligro es inminente, detén la tarea y aleja a las personas.",
+       "2. Avisa a tu jefe inmediato o al COPASST.",
+       "3. Registra el reporte en [POR COMPLETAR: canal oficial: formulario, correo o WhatsApp de SST]: qué, dónde, cuándo y, si puedes, una foto.",
+       "4. SST define la acción y te informa el cierre."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Reporta también los actos inseguros de forma constructiva: el objetivo es corregir, no castigar."
+     }
+    ]
+   },
+   {
+    "title": "Inspecciones de seguridad",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Las inspecciones son recorridos planeados para detectar peligros antes de que causen daño. Las hacen SST, el COPASST y los líderes de área."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Locativas: pisos, escaleras, estanterías, iluminación.",
+       "Extintores, botiquines y camillas.",
+       "Herramientas, equipos y vehículos (preoperacionales).",
+       "EPP y equipos de alturas.",
+       "Almacenamiento de químicos.",
+       "Orden y aseo."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Antes de usar una herramienta, un equipo de alturas o un vehículo, haz su inspección preoperacional. Formatos: [POR COMPLETAR: enlace o ubicación]"
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Peligros y controles",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "¿Cuál es la diferencia entre peligro y riesgo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Son lo mismo",
+      "El peligro es la fuente de daño; el riesgo combina probabilidad y gravedad del daño",
+      "El riesgo es la fuente; el peligro es la probabilidad",
+      "El peligro solo existe en obras"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Peligro = fuente; riesgo = probabilidad × consecuencia."
+    },
+    {
+     "question": "¿Cuál es el control MÁS efectivo de la jerarquía?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "EPP",
+      "Señalización",
+      "Eliminación del peligro",
+      "Capacitación"
+     ],
+     "correctAnswer": 2,
+     "explanation": "Eliminar el peligro es lo más efectivo; el EPP es la última barrera."
+    },
+    {
+     "question": "Un cable eléctrico pelado en el piso es…",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Un acto inseguro",
+      "Una condición insegura",
+      "Un accidente",
+      "Una enfermedad laboral"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Es una situación del entorno: condición insegura."
+    },
+    {
+     "question": "La matriz de peligros se hace una sola vez y no se vuelve a actualizar.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Se actualiza cuando cambian los procesos, ocurre un accidente o aparece un nuevo peligro."
+    },
+    {
+     "question": "¿Cuáles son controles administrativos? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Permisos de trabajo",
+      "Procedimientos y capacitación",
+      "Guardas en máquinas",
+      "Señalización"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Las guardas son controles de ingeniería."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Riesgos físico, químico y biológico",
+  "lecciones": [
+   {
+    "title": "Riesgo físico",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Factor",
+       "Efectos",
+       "Controles"
+      ],
+      "rows": [
+       [
+        "Ruido (cortadoras, taladros, bombas, compresores)",
+        "Pérdida auditiva (hipoacusia), fatiga, estrés.",
+        "Mantenimiento, aislamiento, protección auditiva, rotación."
+       ],
+       [
+        "Vibración (herramientas eléctricas)",
+        "Trastornos en manos y brazos.",
+        "Herramientas en buen estado, pausas, guantes antivibración."
+       ],
+       [
+        "Temperaturas extremas y radiación solar",
+        "Estrés térmico, deshidratación, quemaduras, cáncer de piel.",
+        "Hidratación, sombra, bloqueador, ropa de manga larga, gorra con cubrenuca."
+       ],
+       [
+        "Iluminación deficiente",
+        "Fatiga visual, errores, caídas.",
+        "Iluminación adecuada del puesto y las áreas de paso."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Si trabajas al aire libre en instalaciones de piscinas: aplica bloqueador cada 2 a 3 horas, toma agua aunque no tengas sed y busca sombra en las horas de mayor radiación."
+     }
+    ]
+   },
+   {
+    "title": "Riesgo químico y el Sistema Globalmente Armonizado (SGA)",
+    "durationMin": 8,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Los productos químicos pueden entrar al cuerpo por inhalación, contacto con piel y ojos, ingestión o heridas. Colombia adoptó el SGA (Decreto 1496 de 2018), que estandariza etiquetas y fichas de seguridad."
+     },
+     {
+      "type": "heading",
+      "text": "Las tres herramientas del SGA"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Herramienta",
+       "Para qué sirve"
+      ],
+      "rows": [
+       [
+        "Etiqueta",
+        "Nombre del producto, pictogramas, palabra de advertencia (Peligro / Atención), indicaciones de peligro y consejos de prudencia."
+       ],
+       [
+        "Pictogramas",
+        "Rombos con borde rojo: inflamable, comburente, corrosivo, tóxico agudo, peligro para la salud, irritante, gas a presión, explosivo y peligro para el medio ambiente."
+       ],
+       [
+        "Ficha de datos de seguridad (FDS)",
+        "Documento de 16 secciones: peligros, primeros auxilios, manejo, almacenamiento, EPP, derrames y más."
+       ]
+      ]
+     },
+     {
+      "type": "list",
+      "items": [
+       "Nunca uses un producto sin etiqueta o reenvasado en botellas de bebidas.",
+       "Lee la FDS antes de usar un producto por primera vez.",
+       "Usa el EPP que indica la FDS: guantes, gafas, protección respiratoria.",
+       "Lávate las manos antes de comer, beber o fumar."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Las FDS de los productos que manejamos están en [POR COMPLETAR: ubicación física o enlace]."
+     }
+    ]
+   },
+   {
+    "title": "Químicos de piscinas y spas: manejo seguro",
+    "durationMin": 8,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "En nuestro trabajo se manejan productos como cloro (hipoclorito, tricloro), ácidos para ajustar pH, alguicidas, clarificadores y sal. Mal manejados pueden causar quemaduras, intoxicaciones, incendios y nubes de gas tóxico."
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Nunca mezcles cloro con ácido: libera gas cloro, que es tóxico. Nunca mezcles distintos tipos de cloro entre sí (por ejemplo tricloro con hipoclorito de calcio): pueden reaccionar con calor, fuego o explosión."
+     },
+     {
+      "type": "heading",
+      "text": "Reglas de oro"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Agrega siempre el químico al agua, nunca el agua al químico.",
+       "Dosifica cada producto por separado y con el sistema de circulación encendido.",
+       "Usa guantes de nitrilo, gafas de seguridad y, si hay vapores, protección respiratoria.",
+       "Trabaja en lugares ventilados; evita inhalar los vapores al abrir los envases.",
+       "Almacena en lugar fresco, seco, ventilado, lejos del sol, separado por compatibilidad, con los envases cerrados y etiquetados.",
+       "Transporta los químicos asegurados, separados y fuera de la cabina del vehículo cuando sea posible.",
+       "No dejes químicos al alcance de clientes, niños o mascotas en el lugar de la instalación."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Si ocurre un derrame o una exposición"
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Aleja a las personas y ventila.",
+       "2. Si cayó en la piel o los ojos, lava con abundante agua durante al menos 15 minutos.",
+       "3. Si alguien inhaló gases y tiene dificultad para respirar, llévalo al aire libre y llama al 123.",
+       "4. Contén el derrame según la FDS y reporta el evento a SST."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Procedimiento interno de manejo de químicos: [POR COMPLETAR: documento o enlace]. Línea de información toxicológica: [POR COMPLETAR: número vigente]."
+     }
+    ]
+   },
+   {
+    "title": "Riesgo biológico",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Fuentes",
+       "Efectos",
+       "Controles"
+      ],
+      "rows": [
+       [
+        "Agua estancada o contaminada, hongos, bacterias, virus, fluidos corporales, picaduras y mordeduras.",
+        "Infecciones de piel, respiratorias, gastrointestinales y enfermedades transmisibles.",
+        "Lavado de manos, guantes, vacunación (por ejemplo tétanos), no tocar fluidos sin protección, botiquín."
+       ]
+      ]
+     },
+     {
+      "type": "list",
+      "items": [
+       "Al intervenir piscinas, spas o tanques con agua estancada usa guantes y botas, y lava muy bien las manos al terminar.",
+       "Cubre cualquier herida antes de trabajar en contacto con agua o tierra.",
+       "Si atiendes a una persona herida, usa guantes del botiquín."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "El lavado de manos con agua y jabón durante al menos 20 segundos es la medida más simple y efectiva contra el riesgo biológico."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Riesgos físico, químico y biológico",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "¿Qué pasa si mezclas cloro con ácido?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Mejora la limpieza",
+      "Se libera gas cloro, que es tóxico",
+      "No pasa nada",
+      "El agua se vuelve salada"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Nunca se mezclan: libera gas cloro."
+    },
+    {
+     "question": "¿Cuál es la forma correcta de diluir un químico?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Agua sobre el químico",
+      "Químico sobre el agua",
+      "Da igual",
+      "Mezclar en seco y luego agregar agua"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Siempre el químico al agua."
+    },
+    {
+     "question": "¿Cuántas secciones tiene una ficha de datos de seguridad (FDS)?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "4",
+      "8",
+      "16",
+      "30"
+     ],
+     "correctAnswer": 2,
+     "explanation": "La FDS del SGA tiene 16 secciones."
+    },
+    {
+     "question": "Se puede reenvasar un químico en una botella de gaseosa si se marca con cinta.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Nunca se reenvasa en envases de bebidas: causa intoxicaciones accidentales."
+    },
+    {
+     "question": "Si un químico cae en los ojos de un compañero, ¿qué haces? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Lavar con abundante agua al menos 15 minutos",
+      "Frotar los ojos",
+      "Consultar la FDS y reportar",
+      "Aplicar otro químico para neutralizar"
+     ],
+     "correctAnswer": [
+      0,
+      2
+     ],
+     "explanation": "Lavar con agua, consultar la FDS, buscar atención y reportar."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Ergonomía, riesgo biomecánico y trabajo en casa",
+  "lecciones": [
+   {
+    "title": "Riesgo biomecánico",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Fuentes",
+       "Efectos",
+       "Controles"
+      ],
+      "rows": [
+       [
+        "Posturas prolongadas o forzadas, movimientos repetitivos, manipulación manual de cargas.",
+        "Lesiones osteomusculares, lumbalgias, síndrome del túnel del carpo, tendinitis.",
+        "Pausas activas, ergonomía del puesto, ayudas mecánicas, capacitación en manejo de cargas."
+       ]
+      ]
+     },
+     {
+      "type": "paragraph",
+      "text": "Las lesiones osteomusculares son de las enfermedades laborales más frecuentes en Colombia. Se desarrollan poco a poco: por eso los pequeños hábitos diarios importan."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Si sientes dolor, hormigueo o adormecimiento que se repite, repórtalo a SST antes de que se vuelva una lesión."
+     }
+    ]
+   },
+   {
+    "title": "Manejo manual de cargas",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "En bodega, instalación y entregas movemos cajas de enchapes, porcelanatos, bultos, bombas, filtros y equipos. La técnica correcta protege tu espalda."
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Planea: revisa el peso, el camino y dónde vas a dejar la carga.",
+       "2. Acércate: pies separados, uno ligeramente adelante.",
+       "3. Flexiona las rodillas, no la espalda.",
+       "4. Agarra firme con las dos manos, carga pegada al cuerpo.",
+       "5. Levanta con la fuerza de las piernas, espalda recta.",
+       "6. Gira con los pies, nunca torciendo la cintura.",
+       "7. Descarga flexionando las rodillas."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Si la carga es muy pesada, voluminosa o te tapa la visión, pide ayuda o usa una ayuda mecánica (carretilla, estibador, montacargas con operador certificado)."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Pesos máximos y ayudas mecánicas disponibles: [POR COMPLETAR: según procedimiento interno y la Resolución 2400 de 1979]"
+     }
+    ]
+   },
+   {
+    "title": "Puesto de trabajo con computador",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Pantalla a la altura de los ojos y a un brazo de distancia.",
+       "Codos a 90°, cerca del cuerpo; muñecas rectas.",
+       "Espalda apoyada en el espaldar; pies apoyados en el piso o en un reposapiés.",
+       "Teclado y mouse a la misma altura, cerca del cuerpo.",
+       "Si usas portátil por muchas horas, usa base, teclado y mouse externos.",
+       "Regla 20-20-20: cada 20 minutos mira algo a 6 metros (20 pies) durante 20 segundos."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Ajusta la silla antes que todo: la altura correcta deja tus muslos paralelos al piso."
+     }
+    ]
+   },
+   {
+    "title": "Pausas activas",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Son ejercicios cortos de estiramiento y movilidad durante la jornada. Reducen la fatiga, previenen lesiones y mejoran la concentración."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Zona",
+       "Ejercicio (10 a 15 segundos cada uno)"
+      ],
+      "rows": [
+       [
+        "Cuello",
+        "Inclina la cabeza hacia cada hombro, sin forzar. Luego mira lentamente a cada lado."
+       ],
+       [
+        "Hombros",
+        "Haz círculos hacia atrás y hacia adelante."
+       ],
+       [
+        "Manos y muñecas",
+        "Estira el brazo, palma hacia afuera, y con la otra mano lleva los dedos hacia ti."
+       ],
+       [
+        "Espalda",
+        "Entrelaza las manos y estira los brazos hacia arriba; luego hacia adelante redondeando la espalda."
+       ],
+       [
+        "Piernas",
+        "Ponte de pie, lleva el talón hacia el glúteo sosteniéndote de una superficie."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Haz pausas de 5 a 10 minutos cada 2 horas. Horario de pausas activas: [POR COMPLETAR: horario o recordatorio de la empresa]"
+     }
+    ]
+   },
+   {
+    "title": "Trabajo en casa, remoto y teletrabajo",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Modalidad",
+       "Norma"
+      ],
+      "rows": [
+       [
+        "Teletrabajo",
+        "Ley 1221 de 2008"
+       ],
+       [
+        "Trabajo en casa",
+        "Ley 2088 de 2021"
+       ],
+       [
+        "Trabajo remoto",
+        "Ley 2121 de 2021"
+       ]
+      ]
+     },
+     {
+      "type": "paragraph",
+      "text": "Las reglas del SG-SST también aplican cuando trabajas desde casa: sigues cubierto por la ARL en las actividades propias de tu labor y en el horario acordado."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Adecúa un espacio con buena iluminación y ventilación.",
+       "Aplica las mismas recomendaciones de ergonomía del puesto.",
+       "Respeta horarios, pausas y desconexión laboral.",
+       "Si tienes un accidente realizando tu labor en casa, repórtalo igual que en la oficina."
+      ]
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Ergonomía",
+   "timeLimitMin": 6,
+   "questions": [
+    {
+     "question": "Al levantar una carga, ¿con qué debes hacer la fuerza?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Con la espalda",
+      "Con las piernas, espalda recta",
+      "Con los brazos estirados",
+      "Girando la cintura"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Rodillas flexionadas, espalda recta, fuerza con las piernas."
+    },
+    {
+     "question": "¿Dónde debe estar la pantalla del computador?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Por debajo del mentón",
+      "A la altura de los ojos y a un brazo de distancia",
+      "A un lado del teclado",
+      "Lo más cerca posible"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Altura de los ojos, a un brazo de distancia."
+    },
+    {
+     "question": "Si trabajas desde casa, la ARL no te cubre.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Sigues cubierto en las actividades propias de tu labor."
+    },
+    {
+     "question": "¿Qué haces si la carga es muy pesada? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Pedir ayuda",
+      "Usar una ayuda mecánica",
+      "Levantarla rápido para que pese menos",
+      "Arrastrarla torciendo la espalda"
+     ],
+     "correctAnswer": [
+      0,
+      1
+     ],
+     "explanation": "Pide ayuda o usa ayudas mecánicas."
+    },
+    {
+     "question": "¿Cada cuánto se recomienda una pausa activa?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Una vez a la semana",
+      "Cada 2 horas, de 5 a 10 minutos",
+      "Solo al almuerzo",
+      "Nunca durante la jornada"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Pausas de 5 a 10 minutos cada 2 horas."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Condiciones de seguridad y tareas de alto riesgo",
+  "lecciones": [
+   {
+    "title": "Riesgo locativo, orden y aseo",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Las caídas al mismo nivel son de los accidentes más comunes: pisos mojados, cables, cajas en los pasillos, escaleras sin pasamanos."
+     },
+     {
+      "type": "heading",
+      "text": "Metodología 5S"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "S",
+       "Qué hacer"
+      ],
+      "rows": [
+       [
+        "Clasificar",
+        "Retira lo que no sirve o no se usa."
+       ],
+       [
+        "Ordenar",
+        "Un lugar para cada cosa y cada cosa en su lugar."
+       ],
+       [
+        "Limpiar",
+        "Limpia y detecta daños mientras limpias."
+       ],
+       [
+        "Estandarizar",
+        "Define cómo debe verse cada área."
+       ],
+       [
+        "Disciplina",
+        "Conviértelo en hábito."
+       ]
+      ]
+     },
+     {
+      "type": "list",
+      "items": [
+       "Mantén pasillos, salidas y extintores despejados.",
+       "Señaliza y seca los pisos mojados (showrooms con piscinas y spas en exhibición).",
+       "Apila el material estable, lo pesado abajo; no superes la altura segura de la estantería.",
+       "Usa escaleras en buen estado; nunca te pares en sillas o cajas."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Señalización y código de colores",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La señalización de seguridad en Colombia sigue la NTC 1461. Cada color tiene un significado:"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Color",
+       "Significado",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Rojo",
+        "Prohibición y equipos contra incendio",
+        "Prohibido fumar · extintor"
+       ],
+       [
+        "Amarillo",
+        "Advertencia de peligro",
+        "Riesgo eléctrico · piso mojado"
+       ],
+       [
+        "Azul",
+        "Obligación",
+        "Uso obligatorio de casco o gafas"
+       ],
+       [
+        "Verde",
+        "Información de seguridad y salvamento",
+        "Ruta de evacuación · botiquín · salida"
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Nunca retires, tapes ni cambies de lugar una señal de seguridad."
+     }
+    ]
+   },
+   {
+    "title": "Riesgo eléctrico",
+    "durationMin": 7,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Bombas, calentadores, tableros, iluminación subacuática, spas y saunas trabajan con electricidad, y casi siempre cerca del agua. El agua aumenta mucho el peligro de electrocución."
+     },
+     {
+      "type": "heading",
+      "text": "Las cinco reglas de oro antes de intervenir un circuito"
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Corte efectivo de todas las fuentes de tensión.",
+       "2. Bloqueo y etiquetado de los equipos de corte (candado y tarjeta).",
+       "3. Verificación de ausencia de tensión con un equipo de medida.",
+       "4. Puesta a tierra y en cortocircuito.",
+       "5. Señalización y delimitación de la zona de trabajo."
+      ]
+     },
+     {
+      "type": "list",
+      "items": [
+       "Solo personal calificado y autorizado interviene instalaciones eléctricas (RETIE).",
+       "Nunca trabajes con manos, ropa o pies mojados en equipos energizados.",
+       "No uses extensiones ni herramientas con cables pelados o enchufes rotos.",
+       "Verifica que las instalaciones de piscinas y spas tengan protección diferencial y polo a tierra.",
+       "No sobrecargues tomacorrientes."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Si alguien está electrocutándose, no lo toques: corta primero la energía o sepáralo con un material aislante seco, y llama al 123."
+     }
+    ]
+   },
+   {
+    "title": "Herramientas y equipos",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Usa cada herramienta solo para lo que fue diseñada.",
+       "Inspecciónala antes de usarla: mangos, cables, discos, guardas.",
+       "Nunca retires las guardas de cortadoras, pulidoras o sierras.",
+       "Usa gafas y protección auditiva en cortes de enchapes, porcelanatos y piedra; humedece el corte para reducir el polvo.",
+       "Desconecta la herramienta para cambiar discos o brocas.",
+       "Guarda las herramientas en su lugar al terminar."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "El polvo de corte de piedra y cerámica puede contener sílice cristalina, que daña los pulmones. Corta en húmedo, con extracción o con protección respiratoria adecuada."
+     }
+    ]
+   },
+   {
+    "title": "Trabajo en alturas",
+    "durationMin": 7,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La Resolución 4272 de 2021 regula el trabajo en alturas: toda labor con riesgo de caída a 2,0 metros o más sobre un nivel inferior."
+     },
+     {
+      "type": "heading",
+      "text": "Requisitos antes de subir"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Certificado de trabajo en alturas vigente para tu nivel.",
+       "Concepto médico de aptitud para trabajo en alturas.",
+       "Permiso de trabajo diligenciado y firmado (o lista de chequeo para tareas rutinarias).",
+       "Equipos inspeccionados: arnés, eslingas, línea de vida, anclajes, escaleras, andamios.",
+       "Coordinador de trabajo en alturas y plan de rescate definidos."
+      ]
+     },
+     {
+      "type": "list",
+      "items": [
+       "Nunca subas sin estar conectado a un punto de anclaje certificado.",
+       "Delimita y señaliza el área inferior.",
+       "No trabajes en alturas con lluvia, tormenta eléctrica o viento fuerte.",
+       "Si un equipo sufrió una caída, retíralo de uso."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Si no tienes el curso o el permiso, no subas. Ninguna urgencia justifica trabajar en alturas sin las condiciones."
+     }
+    ]
+   },
+   {
+    "title": "Espacios confinados",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Un espacio confinado tiene entradas y salidas limitadas, no está diseñado para ocupación continua y puede acumular atmósferas peligrosas. Lo regula la Resolución 0491 de 2020."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Ejemplos en nuestro sector: cuartos de máquinas bajo nivel, fosos de bombas, tanques de compensación, cisternas, piscinas vacías profundas con químicos.",
+       "Peligros: falta de oxígeno, gases tóxicos (por ejemplo cloro), gases inflamables, ahogamiento, atrapamiento."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Antes de entrar"
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Permiso de entrada firmado.",
+       "2. Medición de la atmósfera (oxígeno, inflamables y tóxicos) antes y durante el trabajo.",
+       "3. Ventilación del espacio.",
+       "4. Vigía permanente afuera, con comunicación con quien está adentro.",
+       "5. Equipo y plan de rescate listos."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Nunca entres a rescatar a alguien que se desmayó dentro de un espacio confinado sin protección: la mayoría de las víctimas en estos espacios son rescatistas improvisados. Da la alarma y llama al 123."
+     }
+    ]
+   },
+   {
+    "title": "Trabajo en caliente y permisos de trabajo",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "El trabajo en caliente incluye soldadura, corte con pulidora y cualquier tarea que genere chispas o llamas. Requiere permiso de trabajo y un área libre de materiales inflamables."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Tarea de alto riesgo",
+       "Control obligatorio"
+      ],
+      "rows": [
+       [
+        "Trabajo en alturas",
+        "Certificado + permiso de trabajo"
+       ],
+       [
+        "Espacios confinados",
+        "Permiso de entrada + vigía + medición"
+       ],
+       [
+        "Trabajo eléctrico",
+        "Persona calificada + bloqueo y etiquetado"
+       ],
+       [
+        "Trabajo en caliente",
+        "Permiso + extintor a mano + vigía de fuego"
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Formatos de permisos de trabajo y quién los autoriza: [POR COMPLETAR: procedimiento interno]"
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Condiciones de seguridad y alto riesgo",
+   "timeLimitMin": 10,
+   "questions": [
+    {
+     "question": "Según la Resolución 4272 de 2021, ¿desde qué altura se considera trabajo en alturas?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "1 metro",
+      "2 metros",
+      "5 metros",
+      "10 metros"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Desde 2,0 metros sobre un nivel inferior."
+    },
+    {
+     "question": "¿Qué color indica una señal de obligación?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Rojo",
+      "Amarillo",
+      "Azul",
+      "Verde"
+     ],
+     "correctAnswer": 2,
+     "explanation": "Azul = obligación (NTC 1461)."
+    },
+    {
+     "question": "Un compañero se desmaya dentro de un foso de bombas. ¿Qué haces?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Entro de inmediato a sacarlo",
+      "Doy la alarma, llamo al 123 y no entro sin protección",
+      "Le echo agua",
+      "Espero a que despierte"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Los rescatistas improvisados son la mayoría de víctimas en espacios confinados."
+    },
+    {
+     "question": "¿Cuáles son reglas de oro del trabajo eléctrico? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Corte efectivo de la tensión",
+      "Bloqueo y etiquetado",
+      "Verificar ausencia de tensión",
+      "Trabajar rápido para reducir la exposición"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Las cinco reglas: corte, bloqueo, verificación, puesta a tierra, señalización."
+    },
+    {
+     "question": "Se pueden retirar las guardas de la pulidora si estorban para cortar.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Nunca se retiran las guardas."
+    },
+    {
+     "question": "¿Qué metodología se usa para orden y aseo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "PHVA",
+      "5S",
+      "GTC 45",
+      "SGA"
+     ],
+     "correctAnswer": 1,
+     "explanation": "5S: clasificar, ordenar, limpiar, estandarizar, disciplina."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Elementos de protección personal (EPP)",
+  "lecciones": [
+   {
+    "title": "Tipos de EPP",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "El uso correcto de tus EPP es obligatorio y depende del riesgo específico de tu labor."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Elemento",
+       "Te protege de"
+      ],
+      "rows": [
+       [
+        "Casco",
+        "Golpes y caída de objetos."
+       ],
+       [
+        "Gafas de seguridad / careta",
+        "Partículas, salpicaduras químicas y polvo."
+       ],
+       [
+        "Protección auditiva",
+        "Ruido de maquinaria y herramientas."
+       ],
+       [
+        "Protección respiratoria",
+        "Polvos, vapores y gases (el filtro depende del contaminante)."
+       ],
+       [
+        "Guantes",
+        "Cortes, químicos, abrasión, electricidad (según el tipo)."
+       ],
+       [
+        "Chaleco reflectivo",
+        "Atropellamientos; te hace visible."
+       ],
+       [
+        "Calzado de seguridad / botas",
+        "Caída de objetos, perforaciones, resbalones, humedad."
+       ],
+       [
+        "Arnés y eslingas",
+        "Caídas en trabajo en alturas."
+       ],
+       [
+        "Ropa de protección solar",
+        "Radiación UV en trabajo al aire libre."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Uso, mantenimiento y reposición",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Revísalo antes de cada uso.",
+       "Úsalo durante toda la exposición, no solo “un ratico”.",
+       "Si está dañado, repórtalo y pide el cambio: no lo uses así.",
+       "Es personal: no lo prestes.",
+       "Límpialo y guárdalo según las instrucciones del fabricante.",
+       "Los filtros respiratorios y los cartuchos tienen vida útil: cámbialos a tiempo."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "El EPP es la última barrera: no reemplaza los demás controles, los complementa."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Solicitud y reposición de EPP: [POR COMPLETAR: a quién y cómo se pide]"
+     }
+    ]
+   },
+   {
+    "title": "Matriz de EPP por cargo",
+    "durationMin": 3,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Cada cargo tiene asignados los EPP según sus peligros. Consulta los tuyos:"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Cargo",
+       "EPP asignados"
+      ],
+      "rows": [
+       [
+        "Técnico de servicio / instalador",
+        "[POR COMPLETAR: completar]"
+       ],
+       [
+        "Auxiliar de bodega",
+        "[POR COMPLETAR: completar]"
+       ],
+       [
+        "Conductor / mensajero",
+        "[POR COMPLETAR: completar]"
+       ],
+       [
+        "Asesor comercial / showroom",
+        "[POR COMPLETAR: completar]"
+       ],
+       [
+        "Administrativo",
+        "[POR COMPLETAR: completar]"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — EPP",
+   "timeLimitMin": 5,
+   "questions": [
+    {
+     "question": "Si tu EPP está dañado, puedes seguir usándolo hasta que termine la jornada.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Repórtalo y pide el cambio antes de seguir."
+    },
+    {
+     "question": "¿Qué lugar ocupa el EPP en la jerarquía de controles?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "El primero",
+      "El último",
+      "El segundo",
+      "No está en la jerarquía"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Es la última barrera."
+    },
+    {
+     "question": "El EPP se puede prestar entre compañeros para ahorrar.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Es personal."
+    },
+    {
+     "question": "¿Qué EPP se usa al cortar porcelanato con pulidora? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Gafas de seguridad",
+      "Protección auditiva",
+      "Protección respiratoria",
+      "Chaleco reflectivo"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Partículas, ruido y polvo."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Seguridad vial",
+  "lecciones": [
+   {
+    "title": "Plan Estratégico de Seguridad Vial (PESV)",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Los accidentes de tránsito son una de las principales causas de muertes relacionadas con el trabajo en Colombia. El PESV (Ley 2050 de 2020 y Resolución 40595 de 2022) define cómo la empresa gestiona este riesgo."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Aplica a conductores de vehículos de la empresa, a quien usa su vehículo o moto para trabajar y a los desplazamientos en misión.",
+       "Incluye inspecciones preoperacionales, mantenimiento, control de documentos y capacitación.",
+       "El riesgo vial también incluye ser peatón, ciclista o pasajero."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Responsable del PESV y documentos que debe portar el conductor: [POR COMPLETAR: completar]"
+     }
+    ]
+   },
+   {
+    "title": "Conductor seguro",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Haz la inspección preoperacional antes de salir: llantas, frenos, luces, niveles, documentos.",
+       "Respeta los límites de velocidad.",
+       "Usa siempre el cinturón, todos los ocupantes.",
+       "No uses el celular mientras conduces, ni siquiera en semáforo. Si es urgente, detente en un lugar seguro.",
+       "Cero alcohol y sustancias psicoactivas.",
+       "Si sientes sueño, detente y descansa: la fatiga es tan peligrosa como el alcohol.",
+       "Asegura la carga: equipos, químicos y material no deben moverse ni ir sueltos en la cabina."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Nunca respondas mensajes de trabajo mientras conduces. Ninguna cotización vale más que tu vida."
+     }
+    ]
+   },
+   {
+    "title": "Motociclistas, ciclistas y peatones",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Moto: casco certificado abrochado, chaleco o prendas reflectivas, guantes, luces encendidas, no zigzaguear entre carros.",
+       "Bicicleta: casco, luces, reflectivos y respeto de las señales.",
+       "Peatón: cruza por las cebras y puentes, no uses audífonos ni el celular al cruzar.",
+       "En obra o parqueaderos, cuidado con vehículos en reversa."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Qué hacer en un accidente de tránsito",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "1. Detén el vehículo, enciende las luces de parqueo y señaliza.",
+       "2. Verifica si hay heridos y llama al 123. No muevas a los heridos.",
+       "3. Si no hay heridos, toma fotos y sigue el procedimiento de tránsito.",
+       "4. Avisa a tu jefe y a SST: si ibas trabajando, es un accidente de trabajo y se reporta a la ARL."
+      ]
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Seguridad vial",
+   "timeLimitMin": 6,
+   "questions": [
+    {
+     "question": "Está bien responder un WhatsApp de trabajo mientras el semáforo está en rojo.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "No se usa el celular mientras se conduce, ni en semáforo."
+    },
+    {
+     "question": "¿Qué debes hacer antes de salir con un vehículo de la empresa?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Nada",
+      "La inspección preoperacional",
+      "Llenar el tanque solamente",
+      "Llamar al cliente"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La inspección preoperacional es obligatoria."
+    },
+    {
+     "question": "Sientes mucho sueño manejando. ¿Qué haces?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Subo el volumen de la música",
+      "Me detengo en un lugar seguro y descanso",
+      "Acelero para llegar pronto",
+      "Abro la ventana y sigo"
+     ],
+     "correctAnswer": 1,
+     "explanation": "La fatiga es tan peligrosa como el alcohol."
+    },
+    {
+     "question": "Un accidente de tránsito mientras vas a la instalación de un cliente es un accidente de trabajo.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Ocurre con ocasión del trabajo y se reporta a la ARL."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Salud mental, convivencia e inclusión",
+  "lecciones": [
+   {
+    "title": "Salud mental: prioridad nacional",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "El Decreto 0729 de 2025 adopta la Política Nacional de Salud Mental 2025–2034, con metas anuales.",
+       "La Ley 2460 de 2025 refuerza la atención prioritaria a la salud mental de los trabajadores.",
+       "Para 2026 no basta con aplicar la batería de riesgo psicosocial: se exige intervención, seguimiento y ajuste real.",
+       "La empresa debe identificar y atender riesgos asociados a conducta suicida y trastornos mentales."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Señales para estar atento, en ti o en un compañero"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Cansancio que no mejora con el descanso.",
+       "Irritabilidad, aislamiento o pérdida de interés.",
+       "Problemas de sueño o de concentración.",
+       "Sensación constante de no poder con todo.",
+       "Comentarios sobre no querer vivir: tómalos siempre en serio y busca ayuda de inmediato."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Si necesitas apoyo, habla con [POR COMPLETAR: Talento Humano / SST, nombre y contacto]. Línea nacional de salud mental: [POR COMPLETAR: línea vigente]. En crisis, llama al 123. Pedir ayuda es parte del autocuidado."
+     }
+    ]
+   },
+   {
+    "title": "Riesgo psicosocial y la batería",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Los factores de riesgo psicosocial son condiciones del trabajo, de fuera del trabajo y personales que pueden afectar la salud. Se miden con la batería de instrumentos adoptada por la Resolución 2764 de 2022."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Tipo de factor",
+       "Ejemplos"
+      ],
+      "rows": [
+       [
+        "Intralaboral",
+        "Carga de trabajo, control sobre la tarea, liderazgo, relaciones, recompensas."
+       ],
+       [
+        "Extralaboral",
+        "Tiempo libre, desplazamientos, situación económica, vivienda."
+       ],
+       [
+        "Individual",
+        "Hábitos, condiciones de salud, manejo del estrés."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Responde la batería con sinceridad: es confidencial y sus resultados se usan para intervenir, no para evaluarte."
+     }
+    ]
+   },
+   {
+    "title": "Manejo del estrés",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Organiza tu día: prioriza y divide tareas grandes.",
+       "Toma pausas y respira profundo: inhala en 4 tiempos, sostén 4, exhala en 6.",
+       "Pon límites y respeta tu desconexión.",
+       "Duerme lo suficiente y muévete.",
+       "Habla con tu jefe si la carga es excesiva: es información útil para el sistema.",
+       "Busca apoyo profesional si el malestar se prolonga."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Acoso laboral (Ley 1010 de 2006)",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "El acoso laboral es toda conducta persistente y demostrable que busca infundir miedo, intimidación, angustia o desmotivación, o inducir la renuncia."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Modalidad",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Maltrato laboral",
+        "Insultos, gritos, humillaciones."
+       ],
+       [
+        "Persecución laboral",
+        "Cargas excesivas o cambios de horario arbitrarios y reiterados."
+       ],
+       [
+        "Discriminación laboral",
+        "Trato diferente por raza, género, origen, religión u opinión."
+       ],
+       [
+        "Entorpecimiento laboral",
+        "Esconder información o herramientas necesarias para el trabajo."
+       ],
+       [
+        "Inequidad laboral",
+        "Asignar funciones que menosprecian al trabajador."
+       ],
+       [
+        "Desprotección laboral",
+        "Poner en riesgo su integridad sin protección."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Una exigencia razonable de cumplimiento, una evaluación de desempeño o una instrucción de trabajo no son acoso."
+     }
+    ]
+   },
+   {
+    "title": "Acoso sexual y violencia: cómo activar la ruta",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Humillaciones, amenazas, hostigamiento, discriminación o conductas sexuales no deseadas no deben normalizarse."
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. No es “parte del trabajo”: reconoce la situación y no la normalices.",
+       "2. Interviene temprano: registra lo ocurrido y conserva la información pertinente.",
+       "3. Protege a la persona: evita represalias, exposición innecesaria o difusión de información confidencial.",
+       "4. Activa la ruta: acude a SST, Talento Humano, Comité de Convivencia u otros canales según corresponda."
+      ]
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Norma",
+       "Qué establece"
+      ],
+      "rows": [
+       [
+        "Ley 2365 de 2024",
+        "Obliga al empleador a prevenir el acoso sexual laboral."
+       ],
+       [
+        "Decreto 0405 de 2025",
+        "Prohíbe despedir a quien denuncia acoso sexual, durante el trámite y hasta 6 meses después."
+       ],
+       [
+        "Resolución 3461 de 2025",
+        "Fortalece el Comité de Convivencia Laboral como canal formal de denuncia y conciliación."
+       ],
+       [
+        "Convenio 190 OIT",
+        "Marco internacional para erradicar la violencia y el acoso en el mundo del trabajo."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Canal confidencial: [POR COMPLETAR: correo o canal del Comité de Convivencia]"
+     }
+    ]
+   },
+   {
+    "title": "Desconexión laboral",
+    "durationMin": 3,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La Ley 2191 de 2022 reconoce tu derecho a no tener contacto laboral fuera de tu jornada, en vacaciones o descansos."
+     },
+     {
+      "type": "list",
+      "items": [
+       "No estás obligado a responder llamadas, mensajes o correos fuera del horario.",
+       "Las excepciones (por ejemplo, emergencias o cargos de dirección) deben estar definidas en la política.",
+       "Si lideras un equipo, programa los mensajes para el horario laboral."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Enfoque de género e inclusión",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Los riesgos laborales no afectan a todas las personas de la misma manera. El SG-SST incorpora una mirada incluyente y equitativa:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Evaluación de riesgos según género, edad, rol y condiciones físicas.",
+       "Adaptación ergonómica y diseño de EPP con perspectiva de género.",
+       "Protección especial frente a situaciones de vulnerabilidad e inequidad.",
+       "Ajustes razonables para personas con discapacidad.",
+       "Protección reforzada para trabajadoras en embarazo y lactancia."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Si tu EPP o tu puesto de trabajo no se ajustan a tu cuerpo o a tu condición, repórtalo: adaptarlo es parte del sistema."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Salud mental y convivencia",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "¿Qué resolución adopta la batería de riesgo psicosocial?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Resolución 2764 de 2022",
+      "Resolución 0312 de 2019",
+      "Resolución 4272 de 2021",
+      "Resolución 1401 de 2007"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Resolución 2764 de 2022."
+    },
+    {
+     "question": "Ante una situación de acoso, lo correcto es difundirla en el chat del equipo para que todos se enteren.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Se protege la confidencialidad y se activa la ruta formal."
+    },
+    {
+     "question": "¿Cuáles son modalidades de acoso laboral según la Ley 1010 de 2006? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Maltrato",
+      "Persecución",
+      "Evaluación de desempeño",
+      "Discriminación"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Una evaluación de desempeño razonable no es acoso."
+    },
+    {
+     "question": "¿Por qué canales puedes activar la ruta frente al acoso? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "SST",
+      "Talento Humano",
+      "Comité de Convivencia",
+      "Redes sociales personales"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Los canales formales protegen a la persona y la información."
+    },
+    {
+     "question": "Según la Ley 2191 de 2022, no estás obligado a responder mensajes de trabajo fuera de tu jornada.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Es el derecho a la desconexión laboral."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Estilos de vida saludables y autocuidado",
+  "lecciones": [
+   {
+    "title": "Alcohol, tabaco y sustancias psicoactivas",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Un ambiente de trabajo libre de sustancias es más seguro para todos."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Sustancia",
+       "Lo que debes saber"
+      ],
+      "rows": [
+       [
+        "Alcohol",
+        "Prohibido consumirlo o presentarse bajo sus efectos en la jornada laboral."
+       ],
+       [
+        "Tabaco y vapeadores",
+        "La Resolución 1956 de 2008 y la Ley 1335 de 2009 prohíben fumar en áreas cerradas de trabajo."
+       ],
+       [
+        "Sustancias psicoactivas",
+        "Aumentan el riesgo de accidentes y afectan el juicio y los reflejos."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "La Resolución 1843 de 2025 regula la aplicación de pruebas de consumo de sustancias psicoactivas dentro de las evaluaciones médicas ocupacionales."
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Si vas a conducir u operar herramientas, el consumo cero no es negociable."
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Si tienes un problema de consumo, pedir ayuda es confidencial: [POR COMPLETAR: canal de apoyo]"
+     }
+    ]
+   },
+   {
+    "title": "Hábitos saludables",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Hábito",
+       "Recomendación"
+      ],
+      "rows": [
+       [
+        "Alimentación",
+        "Frutas y verduras todos los días; menos azúcar, sal y ultraprocesados."
+       ],
+       [
+        "Hidratación",
+        "Agua durante toda la jornada, más si trabajas al sol."
+       ],
+       [
+        "Actividad física",
+        "Al menos 150 minutos a la semana de actividad moderada."
+       ],
+       [
+        "Sueño",
+        "7 a 8 horas; evita pantallas antes de dormir."
+       ],
+       [
+        "Protección solar",
+        "Bloqueador, gorra y manga larga en trabajo al aire libre."
+       ],
+       [
+        "Chequeos",
+        "Controles médicos periódicos con tu EPS."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cultura del autocuidado",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Autocuidado = reconocer el riesgo + actuar preventivamente + pedir ayuda + reportar."
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Reconocer el riesgo: mira tu entorno antes de empezar cualquier tarea.",
+       "2. Actuar preventivamente: usa tus EPP y sigue el procedimiento.",
+       "3. Pedir ayuda: si algo te supera, física o emocionalmente, dilo.",
+       "4. Reportar: comunica peligros, incidentes y accidentes."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "La prevención no empieza con una emergencia. Empieza con una decisión cotidiana."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Estilos de vida y autocuidado",
+   "timeLimitMin": 5,
+   "questions": [
+    {
+     "question": "¿Cuáles son los cuatro elementos del autocuidado?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Reconocer el riesgo, actuar preventivamente, pedir ayuda y reportar",
+      "Trabajar rápido, no preguntar, terminar y salir",
+      "Usar EPP, firmar, archivar y olvidar",
+      "Solo usar EPP"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Autocuidado = reconocer + actuar + pedir ayuda + reportar."
+    },
+    {
+     "question": "¿Qué norma prohíbe fumar en áreas cerradas de trabajo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Resolución 1956 de 2008",
+      "Ley 1562 de 2012",
+      "Resolución 0312 de 2019",
+      "Decreto 1072 de 2015"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Resolución 1956 de 2008, reforzada por la Ley 1335 de 2009."
+    },
+    {
+     "question": "Se puede trabajar con “un par de cervezas” si la tarea es sencilla.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Está prohibido trabajar bajo los efectos del alcohol."
+    },
+    {
+     "question": "¿Cuánta actividad física semanal se recomienda como mínimo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "30 minutos",
+      "150 minutos",
+      "10 horas",
+      "Ninguna"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Al menos 150 minutos de actividad moderada a la semana."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Medicina del trabajo y enfermedad laboral",
+  "lecciones": [
+   {
+    "title": "Evaluaciones médicas ocupacionales",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Tipo",
+       "Cuándo"
+      ],
+      "rows": [
+       [
+        "De ingreso",
+        "Antes de iniciar labores: verifica tu aptitud para el cargo."
+       ],
+       [
+        "Periódicas",
+        "Durante el contrato, según los riesgos de tu cargo."
+       ],
+       [
+        "De egreso",
+        "Al terminar el contrato."
+       ],
+       [
+        "Post incapacidad / reintegro",
+        "Al volver de una incapacidad prolongada."
+       ],
+       [
+        "Por cambio de ocupación",
+        "Cuando cambias a un cargo con riesgos diferentes."
+       ],
+       [
+        "Específicas",
+        "Por ejemplo, aptitud para trabajo en alturas o manejo de alimentos."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Tu historia clínica ocupacional es confidencial: la empresa solo recibe el concepto de aptitud y las recomendaciones, no tus diagnósticos. Norma: Resolución 1843 de 2025."
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Asiste a tus exámenes y cuéntale al médico laboral con sinceridad tus síntomas: es la forma de detectar a tiempo una enfermedad laboral."
+     }
+    ]
+   },
+   {
+    "title": "Enfermedad laboral",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Es la enfermedad contraída como resultado de la exposición a factores de riesgo propios de la actividad laboral o del medio en que se trabaja (Ley 1562 de 2012). El Decreto 1477 de 2014 contiene la tabla de enfermedades laborales."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Ejemplo",
+       "Factor de riesgo"
+      ],
+      "rows": [
+       [
+        "Síndrome del túnel del carpo, lumbalgia",
+        "Biomecánico"
+       ],
+       [
+        "Hipoacusia",
+        "Ruido"
+       ],
+       [
+        "Dermatitis de contacto",
+        "Químico"
+       ],
+       [
+        "Enfermedades respiratorias",
+        "Polvos, vapores"
+       ],
+       [
+        "Trastornos de ansiedad o depresión asociados al trabajo",
+        "Psicosocial"
+       ]
+      ]
+     },
+     {
+      "type": "paragraph",
+      "text": "Si tienes síntomas que crees relacionados con tu trabajo, consulta a tu EPS e informa a SST. La calificación del origen la hacen la EPS, la ARL y, en caso de desacuerdo, las juntas de calificación de invalidez."
+     }
+    ]
+   },
+   {
+    "title": "Restricciones, recomendaciones e incapacidades",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Si el médico te da restricciones o recomendaciones, entrégalas a SST: la empresa debe ajustar tus funciones.",
+       "Cumple las recomendaciones también fuera del trabajo.",
+       "Entrega tus incapacidades a [POR COMPLETAR: Talento Humano] dentro de [POR COMPLETAR: plazo interno].",
+       "Durante una incapacidad no debes trabajar: tu recuperación es lo primero.",
+       "Si la incapacidad es por accidente de trabajo o enfermedad laboral, la paga la ARL; si es de origen común, la EPS."
+      ]
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Medicina del trabajo",
+   "timeLimitMin": 5,
+   "questions": [
+    {
+     "question": "La empresa puede conocer los diagnósticos de tu historia clínica ocupacional.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Es confidencial; la empresa recibe el concepto de aptitud y las recomendaciones."
+    },
+    {
+     "question": "¿Qué decreto contiene la tabla de enfermedades laborales?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Decreto 1072 de 2015",
+      "Decreto 1477 de 2014",
+      "Decreto 0729 de 2025",
+      "Decreto 1496 de 2018"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Decreto 1477 de 2014."
+    },
+    {
+     "question": "¿Qué tipos de evaluaciones médicas ocupacionales existen? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "De ingreso",
+      "Periódicas",
+      "De egreso",
+      "De cumpleaños"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "También post incapacidad, por cambio de ocupación y específicas."
+    },
+    {
+     "question": "¿Quién paga la incapacidad por un accidente de trabajo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "La EPS",
+      "La ARL",
+      "El trabajador",
+      "Nadie"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Los eventos de origen laboral los cubre la ARL."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Accidentes e incidentes de trabajo",
+  "lecciones": [
+   {
+    "title": "Accidente e incidente: definiciones",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La Ley 1562 de 2012 define ambos conceptos. Reconocer la diferencia ayuda a prevenir eventos más graves."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "",
+       "Definición",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Accidente de trabajo",
+        "Suceso repentino que sobreviene por causa o con ocasión del trabajo y que produce una lesión orgánica, perturbación funcional o psiquiátrica, invalidez o muerte.",
+        "Una caída desde una escalera que causa una fractura."
+       ],
+       [
+        "Incidente (casi accidente)",
+        "Evento relacionado con el trabajo que tuvo el potencial de causar una lesión o enfermedad, pero no llegó a materializarse.",
+        "Resbalar sin caer en un piso mojado sin señalizar."
+       ]
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "También es accidente de trabajo"
+     },
+     {
+      "type": "list",
+      "items": [
+       "El que ocurre cumpliendo órdenes del empleador, aun fuera del lugar y horario de trabajo.",
+       "El que ocurre en el traslado desde la residencia al trabajo o viceversa, cuando el transporte lo suministra el empleador.",
+       "El que ocurre en actividades recreativas, deportivas o culturales en representación del empleador."
+      ]
+     },
+     {
+      "type": "paragraph",
+      "text": "Los accidentes de trabajo se clasifican en leves, graves y mortales."
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Reporta también los incidentes. Cada casi accidente es una advertencia gratuita: si lo atendemos, el accidente no llega."
+     }
+    ]
+   },
+   {
+    "title": "Qué hacer ante un accidente o incidente",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "1. Detén la actividad: suspende la tarea de forma segura y evalúa la situación.",
+       "2. Atiende y avisa: brinda primeros auxilios solo si estás capacitado, llama al 123 si es grave y notifica de inmediato a tu jefe.",
+       "3. Reporta: informa el evento a SST y al COPASST el mismo día, aunque parezca leve.",
+       "4. Atención médica: la ARL indica a qué centro dirigirte; di que es un accidente de trabajo.",
+       "5. Investiga: la empresa analiza las causas para implementar acciones correctivas."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "El reporte a la ARL (FURAT)"
+     },
+     {
+      "type": "paragraph",
+      "text": "El empleador debe reportar el accidente a la ARL en el Formato Único de Reporte de Accidente de Trabajo (FURAT) dentro de los dos días hábiles siguientes (Decreto 1295 de 1994 y Resolución 0156 de 2005). Si el empleador no lo hace, el trabajador puede reportarlo directamente."
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "[POR COMPLETAR: Validar con SST: la presentación dice “2 horas hábiles”. Definir el plazo interno para que el trabajador avise a SST.]"
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Línea de la ARL para reportar: [POR COMPLETAR: número] · Responsable interno: [POR COMPLETAR: nombre y contacto]"
+     }
+    ]
+   },
+   {
+    "title": "Investigación y lecciones aprendidas",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "La Resolución 1401 de 2007 obliga a investigar todos los incidentes y accidentes de trabajo dentro de los 15 días siguientes."
+     },
+     {
+      "type": "list",
+      "items": [
+       "El equipo investigador incluye al jefe inmediato, un representante del COPASST y el responsable del SG-SST.",
+       "Se buscan causas, no culpables: actos, condiciones y fallas del sistema.",
+       "Se definen acciones correctivas con responsables y fechas.",
+       "Las lecciones aprendidas se comparten con todos para que no se repita."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Si participas o presenciaste un evento, tu testimonio es clave. Cuenta lo que pasó con detalle y sin miedo."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Accidentes e incidentes",
+   "timeLimitMin": 6,
+   "questions": [
+    {
+     "question": "Resbalaste en un piso mojado sin señalizar, pero no caíste ni te lesionaste. ¿Qué fue?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Accidente de trabajo leve",
+      "Incidente de trabajo (casi accidente)",
+      "Enfermedad laboral",
+      "Nada; no hay que reportarlo"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Tuvo potencial de lesión pero no se materializó: es un incidente, y se reporta."
+    },
+    {
+     "question": "¿Cuál es el primer paso ante un accidente?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Tomar fotos para redes",
+      "Detener la actividad de forma segura",
+      "Terminar la tarea y luego avisar",
+      "Esperar a fin de mes para reportar"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Primero se detiene la actividad de forma segura."
+    },
+    {
+     "question": "¿En qué formato se reporta el accidente a la ARL?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "FURAT",
+      "RUT",
+      "PILA",
+      "FDS"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Formato Único de Reporte de Accidente de Trabajo."
+    },
+    {
+     "question": "La investigación de un accidente busca encontrar al culpable para sancionarlo.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Busca causas para evitar que se repita."
+    },
+    {
+     "question": "¿Dentro de cuántos días se debe investigar un accidente según la Resolución 1401 de 2007?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "2 días",
+      "15 días",
+      "60 días",
+      "Un año"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Dentro de los 15 días siguientes."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Preparación y respuesta ante emergencias",
+  "lecciones": [
+   {
+    "title": "Plan de emergencias y brigada",
+    "durationMin": 5,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "El plan de prevención, preparación y respuesta ante emergencias identifica las amenazas de cada sede y define cómo actuar (Decreto 1072 de 2015 y Decreto 2157 de 2017)."
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Elemento",
+       "Función"
+      ],
+      "rows": [
+       [
+        "Brigada de emergencia",
+        "Personal entrenado en primeros auxilios, evacuación y control de incendios."
+       ],
+       [
+        "Rutas y salidas",
+        "Señalizadas, despejadas y conocidas por todo el personal."
+       ],
+       [
+        "Punto de encuentro",
+        "Lugar seguro definido para el conteo del personal evacuado."
+       ],
+       [
+        "Alarma",
+        "Señal que indica cuándo evacuar."
+       ],
+       [
+        "Simulacros periódicos",
+        "Prácticas que evalúan y mejoran la capacidad de respuesta."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Puntos de encuentro por sede: [POR COMPLETAR: Medellín · Bogotá · bodega · Miami]. Brigadistas: [POR COMPLETAR: nombres por sede]. Señal de alarma: [POR COMPLETAR: tipo]"
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "¿Quieres ser brigadista? Inscríbete con SST: recibirás formación certificada."
+     }
+    ]
+   },
+   {
+    "title": "Evacuación",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "1. Al oír la alarma, suspende lo que haces y apaga los equipos si es seguro.",
+       "2. Sigue las rutas de evacuación señalizadas, caminando rápido sin correr.",
+       "3. No uses ascensores.",
+       "4. Ayuda a visitantes, clientes y personas con movilidad reducida.",
+       "5. Dirígete al punto de encuentro y repórtate para el conteo.",
+       "6. No regreses hasta que la brigada lo autorice."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "Conserva la calma y sigue las instrucciones de la brigada."
+     }
+    ]
+   },
+   {
+    "title": "Incendios y uso de extintores",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Clase de fuego",
+       "Material",
+       "Extintor adecuado"
+      ],
+      "rows": [
+       [
+        "A",
+        "Sólidos: papel, madera, cartón, telas",
+        "Agua a presión, multipropósito (ABC)"
+       ],
+       [
+        "B",
+        "Líquidos inflamables: gasolina, solventes, pinturas",
+        "Polvo químico seco (ABC o BC), CO₂"
+       ],
+       [
+        "C",
+        "Equipos eléctricos energizados",
+        "CO₂, polvo químico seco. Nunca agua"
+       ],
+       [
+        "D",
+        "Metales combustibles",
+        "Agentes especiales"
+       ],
+       [
+        "K",
+        "Aceites y grasas de cocina",
+        "Extintor tipo K"
+       ]
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Cómo usar el extintor (PASS)"
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Hala el pasador de seguridad.",
+       "2. Apunta la boquilla a la base del fuego.",
+       "3. Aprieta la palanca.",
+       "4. Barre de lado a lado sobre la base del fuego."
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "Intenta apagar solo un conato pequeño, con una salida a tu espalda. Si el fuego crece o hay mucho humo, evacúa y llama al 123. En humo, desplázate agachado."
+     }
+    ]
+   },
+   {
+    "title": "Sismos y otras amenazas",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "heading",
+      "text": "Durante un sismo"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Agáchate, cúbrete y sujétate: bajo una mesa firme o junto a una columna, lejos de ventanas y estanterías.",
+       "No corras a las escaleras ni evacúes durante el movimiento."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Después del sismo"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Evacúa por las rutas señalizadas cuando pare el movimiento.",
+       "Prepárate para réplicas.",
+       "No uses ascensores ni enciendas fuego si hay olor a gas."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Tormenta eléctrica"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Suspende trabajos al aire libre, en alturas y dentro o cerca de piscinas.",
+       "Aléjate del agua y de estructuras metálicas."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Primeros auxilios básicos",
+    "durationMin": 6,
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "Sigue la secuencia PAS: Proteger, Avisar, Socorrer."
+     },
+     {
+      "type": "list",
+      "items": [
+       "1. Proteger: asegura la escena para ti, la víctima y los demás.",
+       "2. Avisar: llama al 123 y a la brigada. Di qué pasó, dónde y cuántas personas hay.",
+       "3. Socorrer: actúa solo hasta donde estés capacitado."
+      ]
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Situación",
+       "Qué hacer"
+      ],
+      "rows": [
+       [
+        "Hemorragia",
+        "Presión directa con gasa o tela limpia, con guantes."
+       ],
+       [
+        "Quemadura",
+        "Agua a temperatura ambiente durante 10 a 20 minutos. No apliques cremas, crema dental ni hielo."
+       ],
+       [
+        "Posible fractura",
+        "No muevas la zona; inmoviliza como esté."
+       ],
+       [
+        "Desmayo",
+        "Acuesta a la persona boca arriba y eleva sus piernas si no hay lesión."
+       ],
+       [
+        "Persona inconsciente que no respira",
+        "Llama al 123 e inicia RCP si estás capacitado."
+       ],
+       [
+        "Casi ahogamiento",
+        "Saca a la persona del agua sin ponerte en riesgo, llama al 123 y verifica si respira."
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "warning",
+      "text": "No muevas a una persona con posible lesión de columna, salvo peligro inminente."
+     },
+     {
+      "type": "callout",
+      "style": "info",
+      "text": "Ubicación de botiquines, camillas y DEA (desfibrilador) por sede: [POR COMPLETAR: completar]"
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación — Emergencias",
+   "timeLimitMin": 8,
+   "questions": [
+    {
+     "question": "Durante una evacuación se pueden usar los ascensores si el edificio es alto.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Nunca se usan ascensores durante una evacuación."
+    },
+    {
+     "question": "¿Qué extintor NO debes usar en un fuego eléctrico (clase C)?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "CO₂",
+      "Polvo químico seco",
+      "Agua",
+      "Multipropósito ABC"
+     ],
+     "correctAnswer": 2,
+     "explanation": "El agua conduce la electricidad."
+    },
+    {
+     "question": "¿Qué haces durante un sismo?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Correr a las escaleras",
+      "Agacharte, cubrirte y sujetarte",
+      "Usar el ascensor",
+      "Salir al balcón"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Agáchate, cúbrete y sujétate; evacúa cuando pare."
+    },
+    {
+     "question": "¿Qué significa PAS en primeros auxilios?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Parar, Atender, Salir",
+      "Proteger, Avisar, Socorrer",
+      "Pedir, Aplicar, Sanar",
+      "Prevenir, Actuar, Seguir"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Proteger, Avisar, Socorrer."
+    },
+    {
+     "question": "¿Qué NO se debe aplicar a una quemadura? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Crema dental",
+      "Hielo",
+      "Agua a temperatura ambiente",
+      "Mantequilla o cremas"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      3
+     ],
+     "explanation": "Solo agua a temperatura ambiente de 10 a 20 minutos."
+    },
+    {
+     "question": "¿Para qué sirve el punto de encuentro?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Para el conteo del personal evacuado en un lugar seguro",
+      "Para guardar los EPP",
+      "Para las pausas activas",
+      "Para recibir visitantes"
+     ],
+     "correctAnswer": 0,
+     "explanation": "Es el lugar seguro para contar al personal."
+    }
+   ]
+  }
+ },
+ {
+  "title": "Cierre y compromiso",
+  "lecciones": [
+   {
+    "title": "¿Qué pasa si no se cumple el SG-SST?",
+    "durationMin": 4,
+    "blocks": [
+     {
+      "type": "table",
+      "headers": [
+       "Consecuencia",
+       "Qué significa"
+      ],
+      "rows": [
+       [
+        "Sanciones económicas",
+        "Multas del Ministerio del Trabajo por incumplir los estándares mínimos."
+       ],
+       [
+        "Cierre temporal",
+        "Suspensión de actividades ante riesgo grave e inminente para los trabajadores."
+       ],
+       [
+        "Investigaciones",
+        "Procesos administrativos por no reportar autoevaluaciones o accidentes."
+       ],
+       [
+        "Consecuencias para el trabajador",
+        "Incumplir normas de SST puede generar procesos disciplinarios según el Reglamento Interno."
+       ],
+       [
+        "Impacto humano",
+        "El mayor costo es la salud y la vida de los trabajadores."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tu compromiso construye un lugar de trabajo seguro",
+    "durationMin": 3,
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Cumplo las normas y procedimientos.",
+       "Me protejo y uso mis EPP.",
+       "Participo en capacitaciones, simulacros y actividades.",
+       "Reporto peligros, incidentes y accidentes."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Contactos clave"
+     },
+     {
+      "type": "table",
+      "headers": [
+       "Necesito…",
+       "Contacto"
+      ],
+      "rows": [
+       [
+        "Reportar un peligro o incidente",
+        "[POR COMPLETAR: canal SST]"
+       ],
+       [
+        "Reportar un accidente",
+        "[POR COMPLETAR: jefe inmediato + SST + línea ARL]"
+       ],
+       [
+        "Emergencia",
+        "123 · Brigada: [POR COMPLETAR: contacto]"
+       ],
+       [
+        "Acoso o convivencia",
+        "[POR COMPLETAR: Comité de Convivencia]"
+       ],
+       [
+        "Apoyo en salud mental",
+        "[POR COMPLETAR: contacto]"
+       ]
+      ]
+     },
+     {
+      "type": "callout",
+      "style": "tip",
+      "text": "¡Gracias por tu compromiso con el SG-SST! Aplica lo aprendido, reporta, cuídate y cuida a tus compañeros."
+     }
+    ]
+   }
+  ],
+  "examen": {
+   "title": "Evaluación final integradora",
+   "timeLimitMin": 15,
+   "questions": [
+    {
+     "question": "Ves un charco de aceite en el pasillo de la bodega. ¿Qué haces primero?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Lo ignoro, no es mi área",
+      "Señalizo o aíslo el área y lo reporto",
+      "Espero a que alguien se caiga",
+      "Tomo una foto para redes"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Controla el peligro inmediato y repórtalo."
+    },
+    {
+     "question": "Un cliente te pide meter la mano en el tablero del spa “un momentico” mientras está energizado. ¿Qué haces?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Lo hago con cuidado",
+      "Corto la energía, bloqueo y verifico antes de intervenir",
+      "Uso guantes de tela",
+      "Le pido al cliente que lo haga"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Las reglas de oro del trabajo eléctrico se cumplen siempre."
+    },
+    {
+     "question": "Debes cambiar una lámpara a 3 metros de altura y no tienes certificado de alturas. ¿Qué haces?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Subo con cuidado",
+      "No subo; aviso a mi jefe para que lo haga personal certificado",
+      "Uso una silla",
+      "Pido a un compañero que sostenga la escalera"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Sin certificado y permiso, no se trabaja en alturas."
+    },
+    {
+     "question": "Mezclar cloro con ácido muriático acelera la limpieza y es seguro en espacios abiertos.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Genera gas cloro tóxico, en cualquier espacio."
+    },
+    {
+     "question": "¿Cuál es el control MENOS efectivo en la jerarquía?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Eliminación",
+      "Sustitución",
+      "Ingeniería",
+      "EPP"
+     ],
+     "correctAnswer": 3,
+     "explanation": "El EPP es la última barrera."
+    },
+    {
+     "question": "¿Cuáles son tus responsabilidades en el SG-SST? (Selecciona todas las correctas)",
+     "type": "MULTI_SELECT",
+     "options": [
+      "Reportar peligros",
+      "Usar EPP",
+      "Participar en capacitaciones",
+      "Firmar la política de SST"
+     ],
+     "correctAnswer": [
+      0,
+      1,
+      2
+     ],
+     "explanation": "Firmar la política es responsabilidad de la alta dirección."
+    },
+    {
+     "question": "Un incidente sin lesionados no se reporta.",
+     "type": "TRUE_FALSE",
+     "options": [
+      "Verdadero",
+      "Falso"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Los incidentes se reportan e investigan."
+    },
+    {
+     "question": "Un compañero lleva semanas aislado, irritable y dice que “no puede más”. ¿Qué haces?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Nada, es su vida privada",
+      "Le escucho sin juzgar y le animo a buscar apoyo con Talento Humano, SST o la línea de salud mental",
+      "Lo comento en el grupo del equipo",
+      "Le digo que se esfuerce más"
+     ],
+     "correctAnswer": 1,
+     "explanation": "Escuchar y orientar hacia ayuda profesional."
+    },
+    {
+     "question": "¿Qué número marcas en Colombia ante una emergencia?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "112",
+      "911",
+      "123",
+      "#767"
+     ],
+     "correctAnswer": 2,
+     "explanation": "Línea única de emergencias: 123."
+    },
+    {
+     "question": "¿Qué pictograma del SGA identifica un producto corrosivo como el ácido?",
+     "type": "MULTIPLE_CHOICE",
+     "options": [
+      "Llama",
+      "Calavera",
+      "Sustancia corroyendo una mano y una superficie",
+      "Signo de exclamación"
+     ],
+     "correctAnswer": 2,
+     "explanation": "El pictograma de corrosión muestra una mano y una superficie afectadas."
+    }
+   ]
+  }
+ }
+]
