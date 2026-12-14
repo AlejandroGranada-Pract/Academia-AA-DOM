@@ -94,7 +94,7 @@
      },
      {
       "type": "paragraph",
-      "text": "La presentación lo destaca citando el Decreto 1072 de 2015, Art. 2.2.4.6.8: todo trabajador es sujeto activo del SG-SST. Ser sujeto activo quiere decir que el sistema no es algo que “hace SST” por ti mientras tú solo recibes charlas. Tú identificas peligros, reportas, usas los controles, opinas, propones mejoras y cuidas a tus compañeros."
+      "text": "Todo trabajador es sujeto activo del SG-SST: el Decreto 1072 de 2015 le asigna responsabilidades propias en el Art. 2.2.4.6.10. Ser sujeto activo quiere decir que el sistema no es algo que “hace SST” por ti mientras tú solo recibes charlas. Tú identificas peligros, reportas, usas los controles, opinas, propones mejoras y cuidas a tus compañeros."
      },
      {
       "type": "table",
@@ -167,7 +167,7 @@
      {
       "type": "callout",
       "style": "tip",
-      "text": "Todo trabajador es sujeto activo del SG-SST (Decreto 1072 de 2015, Art. 2.2.4.6.8). No eres espectador del sistema: lo construyes con lo que haces cada día."
+      "text": "Todo trabajador es sujeto activo del SG-SST (Decreto 1072 de 2015, Art. 2.2.4.6.10). No eres espectador del sistema: lo construyes con lo que haces cada día."
      }
     ]
    },
@@ -341,7 +341,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Dónde consultar las políticas firmadas: [POR COMPLETAR: lugar físico o enlace donde se publican las políticas vigentes de Ambiente Azul y DOM Design]"
+      "text": "Dónde consultar las políticas firmadas: las carteleras del área administrativa y del showroom de Ambiente Azul en Itagüí."
      },
      {
       "type": "image",
@@ -430,7 +430,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Situaciones de turno o disponibilidad acordadas, si existen: [POR COMPLETAR: casos excepcionales definidos por la empresa, por ejemplo servicio técnico de emergencia]"
+      "text": "Situaciones de turno o disponibilidad acordadas, si existen: la empresa puede establecer turnos especiales, y quien trabaje habitualmente domingos o festivos tiene derecho a un día compensatorio remunerado (Reglamento Interno de Trabajo)."
      },
      {
       "type": "heading",
@@ -588,12 +588,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Responsable del SG-SST: [POR COMPLETAR: Nombre y contacto del responsable SST] · ARL: [POR COMPLETAR: Nombre de la ARL y línea de atención]"
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Brigada de emergencias por sede: [POR COMPLETAR: integrantes de la brigada en Medellín, Bogotá y demás sedes] · Jefes a quienes se reporta por área: [POR COMPLETAR: líneas de reporte por área]"
+      "text": "Responsable del SG-SST: Área de SST · ARL: Colmena Seguros · Línea Efectiva Colmena: 401 04 47 en Bogotá y 01 8000 919 667 en el resto del país"
      },
      {
       "type": "heading",
@@ -740,11 +735,6 @@
      {
       "type": "paragraph",
       "text": "Cada objetivo se acompaña de indicadores, por ejemplo: frecuencia y severidad de los accidentes, ausentismo por causa médica, cumplimiento del plan de capacitación, cumplimiento de inspecciones o porcentaje de acciones correctivas cerradas. Los resultados se revisan y permiten decidir dónde reforzar."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Objetivos e indicadores del año: [POR COMPLETAR: metas SG-SST 2026 de la empresa, si SST quiere publicarlas]"
      },
      {
       "type": "heading",
@@ -1045,7 +1035,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Número de estándares que aplica a cada empresa y resultado de la última autoevaluación: [POR COMPLETAR: SST confirma cuántos estándares aplican a Ambiente Azul y a DOM Design y si publica el resultado]"
+      "text": "Resultado de la última autoevaluación: Ambiente Azul obtuvo 96,5 % (aceptable) en su autoevaluación del 26 de diciembre de 2024."
      },
      {
       "type": "heading",
@@ -1215,7 +1205,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Cómo se programan las evaluaciones médicas en la empresa y con qué proveedor: [POR COMPLETAR: procedimiento interno y proveedor de exámenes ocupacionales]"
+      "text": "Cómo se programan las evaluaciones médicas: la empresa paga los exámenes de ingreso, periódicos y de retiro; debes presentarte en la fecha indicada y seguir las recomendaciones médicas (Reglamento Interno de Trabajo)."
      },
      {
       "type": "heading",
@@ -1383,7 +1373,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Canales para reportar acoso en la empresa: [POR COMPLETAR: correo o canal confidencial del Comité de Convivencia y de Talento Humano]"
+      "text": "Canales para reportar acoso en la empresa: el Comité de Convivencia Laboral recibe las quejas por escrito y las trata de forma confidencial. También puedes acudir a Talento Humano."
      },
      {
       "type": "heading",
@@ -1455,11 +1445,6 @@
       "text": "Toda empresa con al menos un trabajador debe hacer y reportar la autoevaluación de estándares mínimos SG-SST. Es un reporte anual: la empresa mide su cumplimiento frente a la Resolución 0312 de 2019, registra el resultado y formula el plan de mejora verificable que exige la Circular 009 de 2025."
      },
      {
-      "type": "callout",
-      "style": "warning",
-      "text": "[POR COMPLETAR: SST confirma la fecha de la autoevaluación 2026 que aparece en la presentación (31 de julio de 2026)]"
-     },
-     {
       "type": "heading",
       "text": "Salud mental prioritaria"
      },
@@ -1476,9 +1461,13 @@
       "text": "La actualización de jornada exige incorporar fatiga laboral, riesgo público y ajustes al Plan Estratégico de Seguridad Vial. Si en algún momento hay instalaciones, despachos, servicios de emergencia o conducción en horario nocturno, deben considerarse el cansancio acumulado, los riesgos de desplazarse de noche y las medidas de seguridad vial correspondientes."
      },
      {
+      "type": "paragraph",
+      "text": "Qué dice la ley hoy: desde el 25 de diciembre de 2025 (Ley 2466 de 2025) el trabajo nocturno es el que se realiza entre las 7:00 p. m. y las 6:00 a. m., y desde el 15 de julio de 2026 la jornada máxima es de 42 horas semanales (Ley 2101 de 2021). Tu horario lo fijan tu contrato y el Reglamento Interno de Trabajo, siempre dentro de esos límites."
+     },
+     {
       "type": "callout",
       "style": "info",
-      "text": "Labores en horario nocturno en la empresa, si existen: [POR COMPLETAR: áreas o tareas que se realizan de noche y medidas definidas]"
+      "text": "Labores en horario nocturno en la empresa, si existen: la empresa puede establecer turnos especiales según el Reglamento Interno de Trabajo."
      },
      {
       "type": "heading",
@@ -1815,7 +1804,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Responsable de SST para escalar estas solicitudes: [POR COMPLETAR: nombre y canal de contacto del responsable SST]"
+      "text": "Responsable de SST para escalar estas solicitudes: el área de SST"
      },
      {
       "type": "heading",
@@ -1936,11 +1925,6 @@
        "4. Repórtalo a tu jefe o al COPASST por el canal establecido.",
        "5. Haz seguimiento: pregunta qué se hizo."
       ]
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Canal para reportar condiciones inseguras: [POR COMPLETAR: formato, correo o aplicación de reporte de actos y condiciones inseguras]"
      },
      {
       "type": "callout",
@@ -2092,7 +2076,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Tu ARL: [POR COMPLETAR: nombre] · Línea de atención 24 h: [POR COMPLETAR: número] · App o portal: [POR COMPLETAR: enlace]"
+      "text": "Tu ARL: Colmena Seguros · Línea de atención 24 h: 401 04 47 en Bogotá y 01 8000 919 667 en el resto del país (Línea Efectiva Colmena)"
      },
      {
       "type": "heading",
@@ -2223,12 +2207,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Integrantes de los comités y Vigía: [POR COMPLETAR: nombres y contacto de los integrantes]"
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Contacto COPASST: [POR COMPLETAR: correo o canal] · Contacto Comité de Convivencia: [POR COMPLETAR: correo o canal confidencial]"
+      "text": "Contacto Comité de Convivencia: el Comité de Convivencia Laboral recibe las quejas por escrito y las trata de forma confidencial."
      },
      {
       "type": "heading",
@@ -2336,7 +2315,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Procedimiento interno para el ingreso de contratistas y visitantes: [POR COMPLETAR: requisitos, formato de ingreso y responsable de verificarlo]"
+      "text": "Procedimiento interno para el ingreso de contratistas y visitantes: cada visitante o contratista entra con autorización del trabajador que lo atiende y presenta un documento de identidad (por ejemplo, el carné de la EPS). Los contratistas de reparación o mantenimiento necesitan además el visto bueno del jefe del área y la documentación solicitada; el jefe de la dependencia emite el pase de ingreso después de verificar los datos. Deben traer los EPP básicos y los propios de su labor (Reglamento Interno de Trabajo)"
      },
      {
       "type": "heading",
@@ -2855,7 +2834,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Consulta la matriz de tu área con [POR COMPLETAR: responsable SST]. Peligros prioritarios de nuestras empresas: [POR COMPLETAR: lista por área: bodega, instalación y servicio técnico, showroom, oficina, conducción]"
+      "text": "Consulta la matriz de tu área con el área de SST. Peligros prioritarios de nuestras empresas: Administrativa (gerencia, arquitectura, ingeniería, diseño, contabilidad): posturas prolongadas, movimientos repetitivos y sismo. Bodega: manipulación de cargas, caídas al mismo nivel, golpes por caída de objetos, contacto eléctrico, falta de orden y aseo, ruido, almacenamiento de material combustible y conducción. Instalación y servicio técnico (técnicos y mensajero): manipulación de cargas (riesgo no aceptable), radiación solar, accidentes de tránsito, contacto eléctrico, riesgo biológico, delincuencia común y químicos de análisis de agua."
      },
      {
       "type": "heading",
@@ -3073,7 +3052,7 @@
       "items": [
        "1. Si el peligro es inminente, detén la tarea y aleja a las personas.",
        "2. Avisa a tu jefe inmediato o al COPASST.",
-       "3. Registra el reporte en [POR COMPLETAR: canal oficial: formulario, correo o WhatsApp de SST]: qué, dónde, cuándo y, si puedes, una foto.",
+       "3. Registra el reporte por el canal oficial de SST: qué, dónde, cuándo y, si puedes, una foto.",
        "4. SST define la acción y te informa el cierre."
       ]
      },
@@ -3250,7 +3229,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Antes de usar una herramienta, un equipo de alturas o un vehículo, haz su inspección preoperacional. Formatos: [POR COMPLETAR: enlace o ubicación]"
+      "text": "Antes de usar una herramienta, un equipo de alturas o un vehículo, haz su inspección preoperacional."
      },
      {
       "type": "heading",
@@ -3797,7 +3776,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Las FDS de los productos que manejamos están en [POR COMPLETAR: ubicación física o enlace]."
+      "text": "Las hojas de seguridad (FDS) de los productos que manejamos te las entrega SST; tenlas a mano en el lugar donde se usan."
      },
      {
       "type": "heading",
@@ -3939,11 +3918,6 @@
       ]
      },
      {
-      "type": "callout",
-      "style": "info",
-      "text": "Tiempo mínimo antes de que el cliente vuelva a usar la piscina o el spa después de dosificar: [POR COMPLETAR: tiempo definido en el procedimiento de servicio técnico]."
-     },
-     {
       "type": "heading",
       "text": "Cuidados especiales en spas y cuartos de máquinas"
      },
@@ -4003,15 +3977,15 @@
       "items": [
        "Guarda los ácidos separados físicamente de los cloros y demás oxidantes; nunca uno encima del otro, para que un goteo no los ponga en contacto.",
        "Ubica los productos sobre estibas o estantes bajos, nunca a nivel de la cabeza.",
-       "Mantén cerca un kit de derrames y una fuente de agua para lavado de ojos: [POR COMPLETAR: ubicación del lavaojos o fuente de agua en bodega y showroom].",
+       "Mantén cerca un kit de derrames y una fuente de agua para lavado de ojos.",
        "En el vehículo, lleva los envases tapados, en posición vertical, asegurados y lejos de combustibles.",
-       "Requisitos de transporte que aplican a nuestros vehículos: [POR COMPLETAR: requisitos internos y legales para el transporte de productos químicos definidos por SST]."
+       "Requisitos de transporte que aplican a nuestros vehículos: el cloro granulado (ácido tricloroisocianúrico) es mercancía peligrosa para el transporte: UN 2468, clase 5.1, comburente (Decreto 1609 de 2002)."
       ]
      },
      {
       "type": "callout",
       "style": "info",
-      "text": "Procedimiento interno de manejo de químicos: [POR COMPLETAR: documento o enlace]. Línea de información toxicológica: [POR COMPLETAR: número vigente]."
+      "text": "Línea de información toxicológica: CISPROQUIM, 01 8000 916012 (en Bogotá 288 6012)."
      },
      {
       "type": "heading",
@@ -4165,7 +4139,7 @@
      },
      {
       "type": "paragraph",
-      "text": "La vacunación es una de las medidas de control que señala la presentación. Para trabajos de obra la vacuna contra el tétanos es especialmente importante. Esquema de vacunación recomendado para cada cargo: [POR COMPLETAR: vacunas definidas por SST según la matriz de peligros]."
+      "text": "La vacunación es una de las medidas de control que señala la presentación. Para trabajos de obra la vacuna contra el tétanos es especialmente importante. Esquema de vacunación recomendado para cada cargo: tétanos y hepatitis B para el personal de instalación y servicio técnico, según la matriz de peligros."
      },
      {
       "type": "heading",
@@ -4276,8 +4250,7 @@
        "Revisa antes de cada uso que no tenga roturas, que las bandas estén elásticas y que el filtro no esté saturado.",
        "Ajústalo a la cara y verifica el sellado: al inhalar debe hundirse levemente y no debe entrar aire por los bordes.",
        "La barba y el vello facial impiden un buen sellado.",
-       "No te lo bajes al cuello para hablar en medio del corte; sal primero de la zona de polvo.",
-       "Tipo de respirador y filtros asignados para corte: [POR COMPLETAR: modelo de respirador y filtro definido por SST en la matriz de EPP]."
+       "No te lo bajes al cuello para hablar en medio del corte; sal primero de la zona de polvo."
       ]
      },
      {
@@ -4604,7 +4577,7 @@
        "Agarre: bordes filosos, superficies con polvo o mojadas reducen el agarre.",
        "Recorrido: escaleras, rampas, pisos mojados, desniveles, puertas y obstáculos.",
        "Destino: dónde y a qué altura vas a dejar la carga.",
-       "Límite de peso para una persona: [POR COMPLETAR: límite de peso definido por SST]."
+       "Límite de peso para una persona: 25 kg de carga compacta para hombres y 12,5 kg para mujeres (Resolución 2400 de 1979, art. 392); por encima de eso usa una ayuda mecánica o pide apoyo."
       ]
      },
      {
@@ -4665,7 +4638,7 @@
        ],
        [
         "Spas y equipos grandes",
-        "Nunca se mueven sin planear: ruta, número de personas, ayudas mecánicas y responsable de dar las órdenes. Procedimiento interno: [POR COMPLETAR: procedimiento para el traslado e instalación de spas y equipos de gran tamaño]."
+        "Nunca se mueven sin planear: ruta, número de personas, ayudas mecánicas y responsable de dar las órdenes."
        ]
       ]
      },
@@ -4701,7 +4674,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Pesos máximos y ayudas mecánicas disponibles: [POR COMPLETAR: según procedimiento interno y la Resolución 2400 de 1979]"
+      "text": "Ayudas mecánicas disponibles: en bodega hay ayudas mecánicas y en instalación se usan montacargas para levantar productos."
      },
      {
       "type": "heading",
@@ -4795,7 +4768,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Si tu silla, tu pantalla o tu escritorio no permiten un ajuste adecuado, solicita una revisión de tu puesto: [POR COMPLETAR: canal para solicitar evaluación del puesto de trabajo]."
+      "text": "Si tu silla, tu pantalla o tu escritorio no permiten un ajuste adecuado, pide al área de SST una revisión de tu puesto."
      },
      {
       "type": "callout",
@@ -4927,7 +4900,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Haz pausas de 5 a 10 minutos cada 2 horas. Horario de pausas activas: [POR COMPLETAR: horario o recordatorio de la empresa]"
+      "text": "Haz pausas de 5 a 10 minutos cada 2 horas."
      },
      {
       "type": "heading",
@@ -5004,7 +4977,7 @@
      },
      {
       "type": "paragraph",
-      "text": "Qué modalidad aplica a tu cargo y en qué condiciones lo define tu contrato o el acuerdo con la empresa: [POR COMPLETAR: cargos y condiciones de trabajo en casa, remoto o teletrabajo en AA y DOM]."
+      "text": "Qué modalidad aplica a tu cargo y en qué condiciones lo define tu contrato o el acuerdo con la empresa: el teletrabajo está regulado en el capítulo XXIV del Reglamento Interno de Trabajo; los días, horarios y elementos de trabajo se fijan en tu contrato o en el acuerdo de teletrabajo."
      },
      {
       "type": "paragraph",
@@ -5072,10 +5045,6 @@
        "Puedo trabajar sin interrupciones constantes durante el horario acordado.",
        "Sé cómo reportar un accidente o una condición insegura desde casa."
       ]
-     },
-     {
-      "type": "paragraph",
-      "text": "Cómo informar a la empresa la dirección y las condiciones de tu lugar de trabajo en casa: [POR COMPLETAR: procedimiento o formato de autorreporte de condiciones en casa]."
      },
      {
       "type": "heading",
@@ -5536,11 +5505,6 @@
       "type": "callout",
       "style": "tip",
       "text": "Nunca retires, tapes ni cambies de lugar una señal de seguridad."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Responsable de la señalización de sedes y bodegas: [POR COMPLETAR: cargo o persona responsable de la señalización]"
      }
     ]
    },
@@ -5656,7 +5620,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Procedimiento interno de bloqueo y etiquetado y lista de personal autorizado para trabajos eléctricos: [POR COMPLETAR: procedimiento y personal autorizado]"
+      "text": "En la empresa se usan interruptores automáticos, bloqueo con candado, señalización en gabinetes con aviso de riesgo eléctrico y EPP dieléctricos."
      }
     ]
    },
@@ -5879,11 +5843,6 @@
       "type": "callout",
       "style": "tip",
       "text": "Antes de subir: certificado vigente, aptitud médica, permiso firmado, equipo inspeccionado, anclaje certificado y plan de rescate. Si falta uno, la tarea no empieza."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Coordinador de trabajo en alturas de la empresa y procedimiento de rescate: [POR COMPLETAR: nombre o cargo del coordinador y plan de rescate]"
      }
     ]
    },
@@ -5995,11 +5954,6 @@
       "type": "callout",
       "style": "tip",
       "text": "Si un lugar es cerrado, de acceso difícil y no está hecho para permanecer en él, no entras sin permiso, medición, ventilación, vigía y plan de rescate."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Inventario de espacios confinados de la empresa y personal capacitado: [POR COMPLETAR: inventario de espacios confinados y personal autorizado]"
      }
     ]
    },
@@ -6095,11 +6049,6 @@
       "type": "callout",
       "style": "tip",
       "text": "El permiso de trabajo no es un trámite: es la verificación final de que todo está listo. Si algo no se cumple, la tarea no se hace."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Formatos de permisos de trabajo y quién los autoriza: [POR COMPLETAR: procedimiento interno]"
      }
     ]
    },
@@ -6175,7 +6124,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Protocolo interno de seguridad para desplazamientos, horario nocturno y manejo de valores: [POR COMPLETAR: protocolo de riesgo público y contacto de reporte]"
+      "text": "La matriz de peligros identifica la delincuencia común en los desplazamientos de técnicos y mensajeros; el control es la capacitación en autocuidado y manejo defensivo."
      }
     ]
    }
@@ -6588,7 +6537,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Solicitud y reposición de EPP: [POR COMPLETAR: a quién y cómo se pide]"
+      "text": "Solicitud y reposición de EPP: al recibir tus EPP firmas el registro de entrega y te comprometes a usarlos correctamente."
      }
     ]
    },
@@ -6609,23 +6558,19 @@
       "rows": [
        [
         "Técnico de servicio / instalador",
-        "[POR COMPLETAR: completar]"
+        "Protección auditiva de inserción; gafas, gorra y mangas contra el sol; guantes y tapabocas para reactivos; guantes, botas dieléctricas y gafas para riesgo eléctrico; guantes de látex y de vaqueta, tapabocas, gafas y botas para riesgo biológico."
        ],
        [
         "Auxiliar de bodega",
-        "[POR COMPLETAR: completar]"
+        "Protección auditiva, tapabocas, gafas, guantes, calzado de seguridad con puntera y botas dieléctricas; para trabajo en alturas, casco con barbuquejo y equipo contra caídas."
        ],
        [
         "Conductor / mensajero",
-        "[POR COMPLETAR: completar]"
-       ],
-       [
-        "Asesor comercial / showroom",
-        "[POR COMPLETAR: completar]"
+        "Los mismos del personal de instalación (la matriz de peligros agrupa al mensajero con los técnicos)."
        ],
        [
         "Administrativo",
-        "[POR COMPLETAR: completar]"
+        "No requiere EPP. Controles ergonómicos: silla ergonómica, reposapiés y pad de mouse."
        ]
       ]
      },
@@ -7297,16 +7242,6 @@
       "type": "callout",
       "style": "tip",
       "text": "El PESV te cubre en cualquier rol en la vía. Las normas de tránsito son una medida de control del SG-SST, no solo una obligación ante la autoridad."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Responsable del PESV y documentos que debe portar el conductor: [POR COMPLETAR: completar]"
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Política de seguridad vial y ajustes del PESV por jornada nocturna: [POR COMPLETAR: política de seguridad vial y horarios o medidas definidos para desplazamientos nocturnos]"
      }
     ]
    },
@@ -7515,11 +7450,6 @@
       "type": "callout",
       "style": "tip",
       "text": "Si eres vulnerable en la vía, hazte visible, sé predecible y no confíes en que el otro te vio."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Requisitos de la empresa para quienes usan moto o bicicleta en misión: [POR COMPLETAR: requisitos y documentación]"
      }
     ]
    },
@@ -7604,11 +7534,6 @@
       "type": "callout",
       "style": "tip",
       "text": "Protege, alerta al 123, auxilia sin mover y reporta. Si ibas trabajando, es accidente de trabajo."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Contacto para reportar accidentes de tránsito, aseguradora del vehículo y ARL: [POR COMPLETAR: teléfonos y canal de reporte]"
      }
     ]
    },
@@ -7664,7 +7589,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Cantidades y condiciones en que el transporte de químicos requiere cumplir requisitos de mercancías peligrosas, y kit de derrames del vehículo: [POR COMPLETAR: confirmar con SST]"
+      "text": "Ten en cuenta que el cloro granulado es mercancía peligrosa para el transporte: UN 2468, clase 5.1, comburente (Decreto 1609 de 2002)."
      },
      {
       "type": "heading",
@@ -7931,7 +7856,7 @@
       "rows": [
        [
         "Malestar que se prolonga (estrés, tristeza, ansiedad, insomnio)",
-        "Tu EPS (consulta de medicina general o psicología) y [POR COMPLETAR: Talento Humano / SST, nombre y contacto]."
+        "Tu EPS (consulta de medicina general o psicología) y Talento Humano o el área de SST."
        ],
        [
         "El malestar está relacionado con la carga, el ambiente o el trato en el trabajo",
@@ -7939,7 +7864,7 @@
        ],
        [
         "Necesitas orientación o un espacio de escucha",
-        "Línea nacional de salud mental: [POR COMPLETAR: línea vigente]. Programas de apoyo de la ARL: [POR COMPLETAR: servicio de la ARL y cómo acceder]."
+        "Programas de apoyo de la ARL: Colmena acompaña a la empresa con talleres psicosociales como tolerancia a la frustración, inteligencia emocional, comunicación asertiva y manejo de emociones."
        ],
        [
         "Crisis o riesgo inmediato para la vida",
@@ -7950,7 +7875,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Si necesitas apoyo, habla con [POR COMPLETAR: Talento Humano / SST, nombre y contacto]. Línea nacional de salud mental: [POR COMPLETAR: línea vigente]. En crisis, llama al 123. Pedir ayuda es parte del autocuidado."
+      "text": "Si necesitas apoyo, habla con Talento Humano o con el área de SST. En crisis, llama al 123. Pedir ayuda es parte del autocuidado."
      },
      {
       "type": "heading",
@@ -8064,8 +7989,8 @@
       "items": [
        "Batería de riesgo psicosocial: es el diagnóstico. Muestra en qué áreas y en qué factores hay mayor riesgo para priorizar acciones.",
        "Pausas: interrumpir la tarea unos minutos para recuperar el cuerpo y la mente; aplica en oficina, showroom, bodega y obra.",
-       "Canales de comunicación: espacios para decir a tiempo que la carga es excesiva, que hay un conflicto o que algo no funciona. [POR COMPLETAR: canales internos disponibles para reportar carga o conflictos]",
-       "Programas de bienestar: actividades que fortalecen la salud física, mental y social. [POR COMPLETAR: programas de bienestar vigentes en AA y DOM]"
+       "Canales de comunicación: espacios para decir a tiempo que la carga es excesiva, que hay un conflicto o que algo no funciona.",
+       "Programas de bienestar: actividades que fortalecen la salud física, mental y social. En 2025, con apoyo de Colmena: tolerancia a la frustración, inteligencia emocional, comunicación asertiva, manejo del tiempo, estilo de vida saludable, prevención del riesgo ergonómico, no consumo de alcohol y sustancias psicoactivas, y orden y aseo."
       ]
      },
      {
@@ -8215,7 +8140,7 @@
      },
      {
       "type": "paragraph",
-      "text": "Si el malestar dura varias semanas, afecta tu sueño, tu alimentación, tus relaciones o tu trabajo, o si aparecen ideas de hacerte daño, consulta a tu EPS y busca apoyo en [POR COMPLETAR: Talento Humano / SST, nombre y contacto]. En crisis, llama al 123."
+      "text": "Si el malestar dura varias semanas, afecta tu sueño, tu alimentación, tus relaciones o tu trabajo, o si aparecen ideas de hacerte daño, consulta a tu EPS y busca apoyo en Talento Humano o el área de SST. En crisis, llama al 123."
      },
      {
       "type": "heading",
@@ -8353,7 +8278,7 @@
       "items": [
        "1. Anota qué pasó, cuándo, dónde, quién estaba y qué se dijo. Guarda mensajes, correos o audios.",
        "2. Si te sientes en capacidad, expresa con calma que la conducta no es aceptable.",
-       "3. Presenta la queja ante el Comité de Convivencia Laboral, que busca soluciones mediante el diálogo confidencial y la conciliación: [POR COMPLETAR: correo o canal del Comité de Convivencia].",
+       "3. Presenta la queja por escrito ante el Comité de Convivencia Laboral, que la trata de forma confidencial y busca soluciones mediante el diálogo y la conciliación.",
        "4. Si la situación no se resuelve internamente, puedes acudir al inspector de trabajo.",
        "5. Si eres testigo, apoya a la persona y ofrece tu testimonio cuando se requiera."
       ]
@@ -8516,7 +8441,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Canal confidencial: [POR COMPLETAR: correo o canal del Comité de Convivencia]"
+      "text": "Canal confidencial: el Comité de Convivencia Laboral recibe las quejas por escrito y las trata de forma confidencial."
      },
      {
       "type": "heading",
@@ -8574,7 +8499,7 @@
       "rows": [
        [
         "Un cliente escribe al WhatsApp de un asesor un domingo en la noche",
-        "El asesor puede responder el lunes en su horario. Es útil tener un mensaje automático que indique el horario de atención: [POR COMPLETAR: horario de atención oficial]."
+        "El asesor puede responder el lunes en su horario. Es útil tener un mensaje automático que indique el horario de atención: showroom de lunes a viernes de 9:00 a. m. a 6:30 p. m. y sábados de 9:00 a. m. a 2:30 p. m.; las demás áreas, según el horario de tu contrato."
        ],
        [
         "Un líder recuerda una tarea a las 10 p. m.",
@@ -8582,7 +8507,7 @@
        ],
        [
         "Un spa de un hotel presenta una falla fuera del horario",
-        "Si existe un esquema de disponibilidad o turnos para emergencias, debe estar definido previamente: [POR COMPLETAR: política de disponibilidad o turnos de servicio técnico, si aplica]."
+        "Si existe un esquema de disponibilidad o turnos para emergencias, debe estar definido previamente: la empresa puede establecer turnos especiales, y quien trabaje habitualmente domingos o festivos tiene derecho a un día compensatorio remunerado (Reglamento Interno de Trabajo)."
        ],
        [
         "Estás de vacaciones y te escriben del trabajo",
@@ -8600,8 +8525,7 @@
        "Antes de terminar tu jornada, deja tus pendientes organizados para el día siguiente.",
        "Usa respuestas automáticas en correo y estado de WhatsApp durante vacaciones o fuera del horario.",
        "Si lideras un equipo, da ejemplo: no esperes respuestas fuera del horario y respeta el descanso de tu gente.",
-       "Si recibes presión constante para responder fuera de tu jornada, habla con tu jefe, Talento Humano o SST.",
-       "Conoce la política interna de desconexión laboral: [POR COMPLETAR: dónde consultar la política de desconexión laboral]."
+       "Si recibes presión constante para responder fuera de tu jornada, habla con tu jefe, Talento Humano o SST."
       ]
      },
      {
@@ -8687,7 +8611,7 @@
        ],
        [
         "Protección reforzada en embarazo y lactancia",
-        "Revisión de la exposición a químicos de piscina, cargas pesadas, posturas prolongadas y jornadas extensas, con los ajustes que indique el médico. Espacio y tiempo para la lactancia: [POR COMPLETAR: sala o espacio de lactancia y cómo solicitarlo]."
+        "Revisión de la exposición a químicos de piscina, cargas pesadas, posturas prolongadas y jornadas extensas, con los ajustes que indique el médico. Al regresar, tienes derecho a dos descansos de 30 minutos al día para la lactancia durante los primeros 6 meses (art. 238 del Código Sustantivo del Trabajo)."
        ]
       ]
      },
@@ -8701,7 +8625,7 @@
        "1. Si tu EPP no te queda bien, no lo adaptes por tu cuenta ni dejes de usarlo: repórtalo y pide la talla adecuada.",
        "2. Si una tarea, una herramienta o tu puesto no se ajustan a tu cuerpo o condición, avísale a tu jefe o a SST.",
        "3. Si estás en embarazo, informa a Talento Humano o SST lo antes posible para revisar tus tareas y exposiciones; tu información médica se maneja con confidencialidad.",
-       "4. Si tienes una discapacidad o una condición de salud que requiera ajustes, solicítalos: [POR COMPLETAR: canal para solicitar ajustes razonables].",
+       "4. Si tienes una discapacidad o una condición de salud que requiera ajustes, solicítalos a Talento Humano o al área de SST.",
        "5. Si presencias o vives discriminación por género, edad, origen, orientación sexual, discapacidad u otra condición, activa la ruta de convivencia."
       ]
      },
@@ -8919,7 +8843,7 @@
      },
      {
       "type": "paragraph",
-      "text": "La Resolución 1956 de 2008 prohíbe fumar en áreas cerradas de trabajo. En la práctica, no se fuma dentro de oficinas, showrooms, bodegas, vehículos de la empresa ni en espacios cerrados de las obras o de las casas, clubes y hoteles de los clientes. Además, nunca se fuma cerca de químicos de piscina, combustibles, solventes, adhesivos o cualquier material inflamable. Si fumas, hazlo solo en las zonas permitidas: [POR COMPLETAR: zonas autorizadas para fumar en cada sede, si existen]."
+      "text": "La Resolución 1956 de 2008 prohíbe fumar en áreas cerradas de trabajo. En la práctica, no se fuma dentro de oficinas, showrooms, bodegas, vehículos de la empresa ni en espacios cerrados de las obras o de las casas, clubes y hoteles de los clientes. Además, nunca se fuma cerca de químicos de piscina, combustibles, solventes, adhesivos o cualquier material inflamable. Si fumas, hazlo solo en las zonas permitidas: fuera de tu turno, porque el Reglamento Interno de Trabajo prohíbe fumar durante la jornada, y nunca en áreas cerradas de trabajo (Ley 1335 de 2009) ni cerca de químicos o materiales inflamables."
      },
      {
       "type": "heading",
@@ -8935,7 +8859,7 @@
      },
      {
       "type": "paragraph",
-      "text": "Regula la aplicación de pruebas de consumo de sustancias psicoactivas dentro de las evaluaciones médicas ocupacionales. Es decir, estas pruebas hacen parte del marco de las evaluaciones médicas ocupacionales y se aplican conforme a esa reglamentación. La forma en que la empresa las implementa se define en sus procedimientos internos: [POR COMPLETAR: política interna de prevención del consumo y procedimiento de pruebas, si aplica]."
+      "text": "Regula la aplicación de pruebas de consumo de sustancias psicoactivas dentro de las evaluaciones médicas ocupacionales. Es decir, estas pruebas hacen parte del marco de las evaluaciones médicas ocupacionales y se aplican conforme a esa reglamentación. La forma en que la empresa las implementa se define en sus procedimientos internos: quien llegue al trabajo en estado de embriaguez o bajo el efecto de sustancias psicoactivas, o consuma en las instalaciones o durante actividades de trabajo, no puede laborar y se le aplica la escala de faltas y sanciones. Si la investigación de un accidente comprueba con exámenes médicos que la persona estaba bajo esos efectos, es falta grave (Reglamento Interno de Trabajo). La empresa tiene además un programa de no consumo con Colmena."
      },
      {
       "type": "heading",
@@ -8987,7 +8911,7 @@
      {
       "type": "callout",
       "style": "tip",
-      "text": "Si tienes un problema de consumo, pedir ayuda es confidencial: [POR COMPLETAR: canal de apoyo]"
+      "text": "Si tienes un problema de consumo, pedir ayuda es confidencial: habla con Talento Humano, con el área de SST o con tu EPS."
      }
     ]
    },
@@ -9301,7 +9225,7 @@
        "Si tienes una lesión, una restricción médica o estás en embarazo, consulta qué ejercicios son adecuados para ti.",
        "Hazlas en un lugar seguro: lejos de vehículos en movimiento, bordes de piscina sin protección, zonas con piso mojado o equipos en operación.",
        "Aprovecha los cambios de tarea para hacerlas, y no las reemplaces por el celular.",
-       "Participa en las pausas programadas: [POR COMPLETAR: horario o responsable de las pausas activas en cada sede]."
+       "Participa en las pausas activas programadas."
       ]
      },
      {
@@ -9537,7 +9461,7 @@
        [
         "Específicas",
         "Certificar la aptitud para tareas de alto riesgo o con requisitos especiales.",
-        "Trabajo en alturas al instalar elementos en terrazas o cubiertas: [POR COMPLETAR: cargos que requieren evaluaciones específicas]."
+        "Evaluación con énfasis en trabajo en alturas para quienes instalan elementos en terrazas o cubiertas."
        ]
       ]
      },
@@ -9575,7 +9499,7 @@
      {
       "type": "list",
       "items": [
-       "1. Asiste en la fecha y hora programadas: [POR COMPLETAR: cómo se agendan las evaluaciones y quién las coordina].",
+       "1. Asiste en la fecha y hora programadas: la empresa las programa y paga, y las practican los médicos de salud ocupacional que designa.",
        "2. Lleva tu documento de identidad, tus gafas o audífonos si los usas y, si aplica, exámenes recientes o fórmulas médicas.",
        "3. Sigue las indicaciones previas que te den (por ejemplo, reposo auditivo antes de una audiometría o ayuno para algunos laboratorios).",
        "4. Responde con sinceridad sobre tus síntomas, antecedentes, medicamentos y trabajos anteriores.",
@@ -9717,7 +9641,7 @@
       "type": "list",
       "items": [
        "1. No esperes: consulta a tu EPS y cuéntale al médico a qué te expones en tu trabajo (ruido, polvo, químicos, cargas, posturas).",
-       "2. Informa a SST para que revise tu puesto y tus exposiciones: [POR COMPLETAR: contacto de SST].",
+       "2. Informa al área de SST para que revise tu puesto y tus exposiciones.",
        "3. Guarda copias de tus consultas, exámenes e historia clínica.",
        "4. Cumple las recomendaciones médicas y asiste a los controles.",
        "5. Si se determina que el origen es laboral, la empresa debe reportarlo a la ARL y a la EPS y tomar medidas para controlar la exposición."
@@ -9755,7 +9679,7 @@
       "items": [
        "Si el médico te da restricciones o recomendaciones, entrégalas a SST: la empresa debe ajustar tus funciones.",
        "Cumple las recomendaciones también fuera del trabajo.",
-       "Entrega tus incapacidades a [POR COMPLETAR: Talento Humano] dentro de [POR COMPLETAR: plazo interno].",
+       "Entrega tus incapacidades a tu jefe inmediato, con el certificado expedido o transcrito por la EPS a más tardar el día hábil siguiente a la fecha del certificado.",
        "Durante una incapacidad no debes trabajar: tu recuperación es lo primero.",
        "Si la incapacidad es por accidente de trabajo o enfermedad laboral, la paga la ARL; si es de origen común, la EPS."
       ]
@@ -9797,7 +9721,7 @@
       "type": "list",
       "items": [
        "1. Pide al médico que te las entregue por escrito y que indique su duración.",
-       "2. Entrégalas a SST: [POR COMPLETAR: contacto de SST y medio para entregar restricciones y recomendaciones].",
+       "2. Entrégalas al área de SST.",
        "3. SST, con tu jefe, revisa tus tareas y define los ajustes o la reubicación temporal que se necesiten.",
        "4. Cúmplelas en el trabajo y fuera de él: si tienes restricción de cargas, tampoco cargues bultos pesados en tu casa.",
        "5. Si en tu área te piden hacer algo que va en contra de tu restricción, dilo con respeto y avisa a SST.",
@@ -9817,7 +9741,7 @@
       "items": [
        "1. Solicita al médico la incapacidad por escrito, con fechas de inicio y fin.",
        "2. Avisa a tu jefe inmediato el mismo día que no podrás asistir.",
-       "3. Entrega la incapacidad a [POR COMPLETAR: Talento Humano] dentro de [POR COMPLETAR: plazo interno], por [POR COMPLETAR: medio de entrega: correo, plataforma o físico].",
+       "3. Entrega la incapacidad a tu jefe inmediato, con el certificado expedido o transcrito por la EPS, a más tardar el día hábil siguiente a la fecha del certificado.",
        "4. Si la incapacidad es por un accidente de trabajo o una enfermedad laboral, verifica que el evento esté reportado a la ARL.",
        "5. No trabajes durante la incapacidad, ni siquiera respondiendo tareas desde la casa.",
        "6. Al terminar, si la incapacidad fue prolongada, asiste a la evaluación post incapacidad o de reintegro antes de retomar tus tareas."
@@ -10268,7 +10192,7 @@
      {
       "type": "callout",
       "style": "warning",
-      "text": "[POR COMPLETAR: Validar con SST: la presentación dice “2 horas hábiles”. Definir el plazo interno para que el trabajador avise a SST.]"
+      "text": "Avisa de inmediato a tu jefe inmediato, que ordena los primeros auxilios y la remisión médica (Reglamento Interno de Trabajo). La empresa reporta el accidente a la ARL y a la EPS dentro de los 2 días hábiles siguientes."
      },
      {
       "type": "paragraph",
@@ -10295,12 +10219,7 @@
      {
       "type": "callout",
       "style": "info",
-      "text": "Línea de la ARL para reportar: [POR COMPLETAR: número] · Responsable interno: [POR COMPLETAR: nombre y contacto]"
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Personal de Miami: [POR COMPLETAR: procedimiento de atención médica y reporte de accidentes aplicable al personal que trabaja en la sede de Miami]"
+      "text": "Línea de la ARL para reportar: Línea Efectiva Colmena, 401 04 47 en Bogotá y 01 8000 919 667 en el resto del país · Responsable interno: área de SST."
      },
      {
       "type": "heading",
@@ -10806,17 +10725,12 @@
       ]
      },
      {
-      "type": "callout",
-      "style": "info",
-      "text": "Puntos de encuentro por sede: [POR COMPLETAR: Medellín · Bogotá · bodega · Miami]. Brigadistas: [POR COMPLETAR: nombres por sede]. Señal de alarma: [POR COMPLETAR: tipo]"
-     },
-     {
       "type": "heading",
       "text": "Simulacros"
      },
      {
       "type": "paragraph",
-      "text": "Los simulacros son prácticas que evalúan y mejoran la capacidad de respuesta. La Resolución 0312 de 2019 pide realizarlos como mínimo una vez al año con la participación de todos los trabajadores. Un simulacro no es tiempo perdido: muestra cuánto tardamos en evacuar, si la alarma se oye en la bodega, si las salidas están despejadas y si alguien queda por fuera del conteo. Participa en serio, como si fuera real."
+      "text": "Los simulacros son prácticas que evalúan y mejoran la capacidad de respuesta. El Decreto 1072 de 2015 (Art. 2.2.4.6.25) pide realizarlos como mínimo una vez al año con la participación de todos los trabajadores. Un simulacro no es tiempo perdido: muestra cuánto tardamos en evacuar, si la alarma se oye en la bodega, si las salidas están despejadas y si alguien queda por fuera del conteo. Participa en serio, como si fuera real."
      },
      {
       "type": "heading",
@@ -11406,11 +11320,6 @@
      },
      {
       "type": "callout",
-      "style": "info",
-      "text": "Ubicación de botiquines, camillas y DEA (desfibrilador) por sede: [POR COMPLETAR: completar]"
-     },
-     {
-      "type": "callout",
       "style": "tip",
       "text": "Proteger, Avisar, Socorrer: en ese orden. Ayuda hasta donde estés capacitado y nunca te conviertas en una víctima más."
      }
@@ -11495,11 +11404,6 @@
      {
       "type": "paragraph",
       "text": "La sede de Miami está expuesta a amenazas distintas a las de Colombia, como huracanes y tormentas tropicales, y allí el número de emergencias es el 911. Sus procedimientos deben seguir el plan propio de esa sede y las indicaciones de las autoridades locales."
-     },
-     {
-      "type": "callout",
-      "style": "info",
-      "text": "Plan de emergencias de la sede de Miami (huracanes, punto de encuentro, contactos): [POR COMPLETAR: procedimiento y contactos de la sede de Miami]"
      },
      {
       "type": "heading",
@@ -11840,23 +11744,23 @@
       "rows": [
        [
         "Reportar un peligro o incidente",
-        "[POR COMPLETAR: canal SST]"
+        "Jefe inmediato y área de SST"
        ],
        [
         "Reportar un accidente",
-        "[POR COMPLETAR: jefe inmediato + SST + línea ARL]"
+        "Jefe inmediato + área de SST + Línea Efectiva Colmena 401 04 47 (Bogotá) / 01 8000 919 667"
        ],
        [
         "Emergencia",
-        "123 · Brigada: [POR COMPLETAR: contacto]"
+        "123 · Brigada de emergencias de tu sede"
        ],
        [
         "Acoso o convivencia",
-        "[POR COMPLETAR: Comité de Convivencia]"
+        "Comité de Convivencia Laboral: queja por escrito, trámite confidencial"
        ],
        [
         "Apoyo en salud mental",
-        "[POR COMPLETAR: contacto]"
+        "Talento Humano, área de SST o tu EPS · En crisis, 123"
        ]
       ]
      },
